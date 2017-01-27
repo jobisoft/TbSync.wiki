@@ -1,6 +1,6 @@
 ## Install Add-On
 
-The TbSync Add-On is not yet listed in the Mozilla Add-On repository, you have to install it manually. First download the "XPI" file of the latest release from this location (e.g. _TbSync-0.6.3.xpi_):
+The TbSync Add-On is not yet listed in the Mozilla Add-On repository, you have to install it manually. First download the "XPI" file (e.g. _TbSync-0.6.4.xpi_) of the latest release from this location:
 https://github.com/jobisoft/TbSync/releases
 
 Open Mozilla Thunderbird, go to the Add-On page, click on the gear icon located in the upper right corner, select "Install from file ..." and select the downloaded XPI file. Thunderbird will ask to be restarted.
