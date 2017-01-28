@@ -9,6 +9,10 @@ Open Mozilla Thunderbird, go to the Add-On page, click on the gear icon located 
 
 After the Add-On has been installed successfully, the current status of the Add-On is shown in the lower right corner of the main Thunderbird window. A double click on that status field will open the TbSync account manager.
 
+![TbSync Account Manager](https://github.com/jobisoft/TbSync/raw/master/screenshots/TbSync_000.png)
+
+## Working with the TbSync account manager
+
 ![TbSync Account Manager](https://github.com/jobisoft/TbSync/raw/master/screenshots/TbSync_001.png)
 
 There is not much to see, if there have not yet been defined any accounts. Click on the + symbol to add a new account.
