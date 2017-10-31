@@ -1,3 +1,1 @@
-Solved user questions can be found here:
-
-[Closed issues marked as questions](https://github.com/jobisoft/TbSync/issues?q=is%3Aissue+label%3Aquestion)
+User questions can be found in the [issue section](https://github.com/jobisoft/TbSync/issues?q=is%3Aissue+label%3Aquestion). Please check there, before posting an new question.
