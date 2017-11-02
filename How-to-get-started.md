@@ -1,9 +1,8 @@
 ## Install Add-On
 
-The TbSync Add-On is not yet listed in the Mozilla Add-On repository, you have to install it manually. First download the "XPI" file (e.g. _TbSync-0.6.4.xpi_) of the latest release from this location:
-https://github.com/jobisoft/TbSync/releases
+The TbSync Add-On is listed in the Mozilla Add-On [repository](https://addons.mozilla.org/de/thunderbird/addon/tbsync/). To install the official version of TbSync, open Mozilla Thunderbird, got to the Add-On page and search for "TbSync". Install TbSync from the result list.
 
-Open Mozilla Thunderbird, go to the Add-On page, click on the gear icon located in the upper right corner, select "Install from file ..." and select the downloaded XPI file. Thunderbird will ask to be restarted.
+The official version might not be the latest release. To get the latest release, download the "XPI" file from the [latest github release](https://github.com/jobisoft/TbSync/releases). To install the latest release, open Mozilla Thunderbird, go to the Add-On page, click on the gear icon located in the upper right corner, select "Install from file ..." and select the downloaded XPI file. Thunderbird will ask to be restarted.
 
 ## Open TbSync account manager
 
@@ -17,15 +16,9 @@ After the Add-On has been installed successfully, the current status of the Add-
 
 There is not much to see, if there have not yet been defined any accounts. Click on the + symbol to add a new account.
 
-![TbSync Account Manager](https://github.com/jobisoft/TbSync/raw/master/screenshots/TbSync_002.png)
+![TbSync Account Manager](https://raw.githubusercontent.com/jobisoft/TbSync/master/screenshots/autodiscover.png)
 
-The new account has an auto-generated name, which you can change. Select one of the available options to configure your account.
-
-![TbSync Account Manager](https://github.com/jobisoft/TbSync/raw/master/screenshots/TbSync_003.png)
-
-Most ActiveSync server support an **automated configuration** process called Autodiscover. If this is not working for your ActiveSync account, you have to select the **custom configuration** and enter the server details by yourself. 
-
-Since Microsoft does not support autodiscover for outlook.com, TbSync provides an extra option to load a server configuration which is known to work with outlook.com accounts.
+Choose a name to identify the ActiveSync account, enter the user name (probably an email address) and your password. Most ActiveSync server support an **automated configuration** process called Autodiscover. If this is not working for your ActiveSync account, you have to select the **custom configuration** and enter the server details by yourself. 
 
 A fully configured account will look like this:
 
