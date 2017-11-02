@@ -1,1 +1,1 @@
-User questions can be found in the [issue section](https://github.com/jobisoft/TbSync/issues?q=is%3Aissue+label%3Aquestion). Please check there, before posting an new question.
+User questions can be found in the [issue section](https://github.com/jobisoft/TbSync/issues?q=is%3Aissue+label%3Aquestion). Please check there, before posting a new question.
