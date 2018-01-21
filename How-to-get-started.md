@@ -30,6 +30,6 @@ To connect the account and to initialize synchronization, click on _Connect acco
 
 ![TbSync Account Manager](https://github.com/jobisoft/TbSync/raw/master/screenshots/TbSync_005.png)
 
-At the moment only contact folders and calendar folders are supported. The default folders will be synchronized automatically. To subscribe/unsubscribe a folder, double click on it. 
+TbSync supports contact folders, tasks folders and calendar folders. The default folders will be synchronized automatically. To subscribe/unsubscribe a folder, double click on it. 
 
-The status of each folder will contain the name of the local synchronized item: The default calendar of the shown outlook account has been synchronized to a Thunderbird calendar called _Outlook.Kalender_ and the default address book has been synchronized to a Thunderbird address book called _Outlook.Kontakte_. You are free to change these auto-generated names. If you delete one of these local items, they will be recreated during the next synchronization.
+The status of each folder will contain the name of the local synchronized item: The default calendar of the shown outlook account has been synchronized to a Thunderbird calendar called _Kalender (Outlook)_ and the default address book has been synchronized to a Thunderbird address book called _Kontakte (Outlook)_ You are free to change these auto-generated names. If you delete one of these local items, they will be recreated during the next synchronization.
