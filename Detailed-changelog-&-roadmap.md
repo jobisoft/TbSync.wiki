@@ -30,6 +30,7 @@
 
 ### Todo v0.7.x:
  - [ ] retry on network errors
+ - [ ] limit upload/download data to 1 year
  - [ ] timezone data object does not set all parameters, unknown yet if that is bad
  - [ ] remove entry from changelog only after it is confirmed by the server, not after it is send to the server
  - [ ] rewrite tz-push contact sync code
