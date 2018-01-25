@@ -32,7 +32,7 @@
  - [ ] retry on network errors
  - [ ] limit upload/download data to 1 year
  - [ ] timezone data object does not set all parameters, unknown yet if that is bad
- - [ ] remove entry from changelog only after it is confirmed by the server, not after it is send to the server
+ - [x] remove entry from changelog only after it is confirmed by the server, not after it is send to the server
  - [ ] rewrite tz-push contact sync code
  - [ ] categories of outlook.com contacts do not sync
  - [ ] some contact fields cannot be cleared (fix blanks bug also for contacts group, not only for contacts2)
