@@ -16,3 +16,10 @@ Default: 7
 Defines the maximum time to wait for an answer from the server in milliseconds. If that timeout is reached, sync stops with an timeout error.
 
 Default: 90000
+***
+
+**extensions.tbsync.eas.maxitems**
+
+Defines the maximum items transmitted per request.
+
+Default: 100
