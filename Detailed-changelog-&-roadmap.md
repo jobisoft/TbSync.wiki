@@ -16,7 +16,6 @@
 -  takeTargetOffline does not use unique names
 -  fix #22 (fix of actual bug is postponed, until I get proper debug log)
 -  fix #24 (fix of actual bug is postponed, until I get proper debug log)
--  add horde account option to cope with special horde EAS implementation
 -  impl. ResponseRequested, AppointmentReplyTime & ResponseType (all 14.0)
 -  impl. MeetingStatus
 
