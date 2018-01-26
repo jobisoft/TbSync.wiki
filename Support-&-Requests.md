@@ -1,3 +1,10 @@
+## Feature Request?
+
 You can use the [issue section](https://github.com/jobisoft/TbSync/issues?q=is%3Aissue) for support or feature requests, but please take the extra minute to check, if your question has been asked and answered already.
 
 Also take a look at the [roadmap](https://github.com/jobisoft/TbSync/wiki/Detailed-changelog-&-roadmap), to see if a feature is scheduled to be implemented. If so, it is obviously not yet implemented. Asking me how long it will take, will not get it done any faster. A [donation](https://www.paypal.me/johnbieling) might help :-)
+
+## Found a bug?
+
+First update to the latest beta of the latest [release](https://github.com/jobisoft/TbSync/releases), activate debug logging (TbSync Account Manager -> Help), try to reproduce the error and send me the debug.log.
+
