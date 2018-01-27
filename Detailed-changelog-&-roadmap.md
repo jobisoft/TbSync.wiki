@@ -28,10 +28,11 @@
  - remove sync loop in case server used MoreAvailable
 
 ### Todo v0.7.x:
- - [ ] retry on network errors
- - [x] limit upload/download of event data
- - [ ] timezone data object does not set all parameters, unknown yet if that is bad
  - [x] remove entry from changelog only after it is confirmed by the server, not after it is send to the server
+ - [x] limit upload/download of event data
+ - [x] fix parser error on bad user data
+ - [ ] retry on network errors
+ - [ ] timezone data object does not set all parameters, unknown yet if that is bad
  - [ ] rewrite tz-push contact sync code
  - [ ] categories of outlook.com contacts do not sync
  - [ ] some contact fields cannot be cleared (fix blanks bug also for contacts group, not only for contacts2)
