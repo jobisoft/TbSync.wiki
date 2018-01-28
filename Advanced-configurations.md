@@ -22,4 +22,4 @@ Default: 90000
 
 Defines the maximum items transmitted per request.
 
-Default: 100
+Default: 50
