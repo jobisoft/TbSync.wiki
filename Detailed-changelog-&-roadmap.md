@@ -39,6 +39,7 @@
  - [ ] contact lists do not sync
  - [ ] fix S.Proust problem
  - [ ] bring back extended addressbook fields (#6)
+ - [ ] try requestIdleCallback()
 
 ### Todo v0.8.x:
  - [ ] improve invites
