@@ -1,3 +1,9 @@
+A few special options cannot be set in TbSync directly, but in the Thunderbird advanced options. You can find them here:
+
+<img src="https://github.com/jobisoft/TbSync/raw/master/screenshots/AdvancedConfig.png" width="500"> 
+
+***
+
 **extensions.tbsync.eas.synclimit**
 
 Defines how many old events should be synced from the server to Thunderbird. The following integer values are allowed:
