@@ -2,7 +2,8 @@
  - [x] remove entry from changelog only after it is confirmed by the server, not after it is send to the server
  - [x] limit upload/download of event data
  - [x] fix parser error on bad user data
- - [ ] check for Commands after checking Response in sendlocalchanges
+ - [x] check for Commands after checking Response in sendlocalchanges
+ - [x] allow for soft fail on rejected items (skip invalid items and sync all others, error message at the end, include ics string of skipped items in debug log) 
  - [ ] store options from autodiscover to check if getItemEstimate is allowed
  - [ ] timezone data object does not set all parameters, unknown yet if that is bad
  - [ ] rewrite tz-push contact sync code
@@ -11,6 +12,7 @@
  - [ ] contact lists do not sync
  - [ ] fix S.Proust problem
  - [ ] bring back extended addressbook fields (#6)
+ - [ ] add company field to contacts
  - [ ] try requestIdleCallback()
 
 ### Todo v0.8.x:
