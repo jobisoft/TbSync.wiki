@@ -1,6 +1,6 @@
 ### Todo v0.7.x:
  - [x] remove entry from changelog only after it is confirmed by the server, not after it is send to the server
- - [x] limit upload/download of event data
+ - [x] limit upload/download of event data as supported by EAS (all, 6month, 3 month, 1 month, 2 weeks)
  - [x] fix parser error on bad user data
  - [x] check for Commands after checking Response in sendlocalchanges
  - [x] allow for soft fail on rejected items (skip invalid items and sync all others, error message at the end, include ics string of skipped items in debug log) 
