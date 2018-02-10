@@ -21,4 +21,7 @@
  - [ ] add support for global address book (if possible)
  - [ ] think about marking unsyced changes via category
  - [ ] add support for push sync ([heartbeat/ping](https://technet.microsoft.com/en-us/library/ff459598.aspx))
+
+### Others:
+ - [ ] Make TBSync/Exchange address book default in Thunderbird ([issue #49](https://github.com/jobisoft/TbSync/issues/49))
  
