@@ -7,8 +7,11 @@
  - [x] store options from autodiscover to check if getItemEstimate, FolderDelete and GetUserInfo is allowed
  - [ ] update OPTIONS periodically
  - [ ] if autodiscover account failed to connect to server, run autodiscover again
+ - [ ] improve invites
  - [x] timezone data object does not set all parameters, unknown yet if that is bad (it is not, see [this](https://github.com/jobisoft/TbSync/commit/a8bb279e2c94941515bccf727c38974df47503d1) commit)
  - [ ] impr. guessing of timezone (currently only the offset is used, map names somehow?)
+
+### Todo v0.8.x:
  - [ ] rewrite tz-push contact sync code
  - [ ] categories of outlook.com contacts do not sync
  - [ ] some contact fields cannot be cleared (fix blanks bug also for contacts group, not only for contacts2)
@@ -18,8 +21,7 @@
  - [ ] add company field to contacts
  - [ ] try requestIdleCallback()
 
-### Todo v0.8.x:
- - [ ] improve invites
+### Todo v0.9.x:
  - [ ] add support for global address book (if possible)
  - [ ] think about marking unsyced changes via category
  - [ ] add support for push sync ([heartbeat/ping](https://technet.microsoft.com/en-us/library/ff459598.aspx))
