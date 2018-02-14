@@ -5,6 +5,7 @@
  - [x] check for Commands after checking Response in sendlocalchanges
  - [x] allow for soft fail on rejected items (skip invalid items and sync all others, error message at the end, include ics string of skipped items in debug log) 
  - [x] store options from autodiscover to check if getItemEstimate, FolderDelete and GetUserInfo is allowed
+ - [x] rewrite account manager to work with TB60
  - [x] update OPTIONS periodically
  - [ ] if autodiscover account failed to connect to server, run autodiscover again
  - [ ] improve invites
