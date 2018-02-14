@@ -11,6 +11,7 @@
  - [ ] improve invites
  - [x] timezone data object does not set all parameters, unknown yet if that is bad (it is not, see [this](https://github.com/jobisoft/TbSync/commit/a8bb279e2c94941515bccf727c38974df47503d1) commit)
  - [ ] impr. guessing of timezone (currently only the offset is used, map names somehow?)
+ - [ ] check all wbxml for xml violations
 
 ### Todo v0.8.x:
  - [ ] rewrite tz-push contact sync code
