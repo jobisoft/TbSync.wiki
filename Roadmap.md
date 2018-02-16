@@ -10,9 +10,9 @@
  - [x] update OPTIONS periodically
  - [x] parallelize autodiscover request
  - [ ] if autodiscover account failed to connect to server, run autodiscover again
- - [ ] improve invites
- - [ ] impr. guessing of timezone (currently only the offset is used, map names somehow?)
  - [ ] check all wbxml for xml violations
+ - [ ] impr. guessing of timezone (currently only the offset is used, map names somehow?)
+ - [ ] improve invites
 
 ### Todo v0.8.x:
  - [ ] rewrite tz-push contact sync code
