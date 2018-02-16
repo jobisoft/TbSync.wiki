@@ -5,11 +5,12 @@
  - [x] check for Commands after checking Response in sendlocalchanges
  - [x] allow for soft fail on rejected items (skip invalid items and sync all others, error message at the end, include ics string of skipped items in debug log) 
  - [x] store options from autodiscover to check if getItemEstimate, FolderDelete and GetUserInfo is allowed
+ - [x] timezone data object does not set all parameters, unknown yet if that is bad (it is not, see [this](https://github.com/jobisoft/TbSync/commit/a8bb279e2c94941515bccf727c38974df47503d1) commit)
  - [x] rewrite account manager to work with TB60
  - [x] update OPTIONS periodically
+ - [x] parallelize autodiscover request
  - [ ] if autodiscover account failed to connect to server, run autodiscover again
  - [ ] improve invites
- - [x] timezone data object does not set all parameters, unknown yet if that is bad (it is not, see [this](https://github.com/jobisoft/TbSync/commit/a8bb279e2c94941515bccf727c38974df47503d1) commit)
  - [ ] impr. guessing of timezone (currently only the offset is used, map names somehow?)
  - [ ] check all wbxml for xml violations
 
