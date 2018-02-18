@@ -10,6 +10,7 @@
  - [x] update OPTIONS periodically
  - [x] parallelize autodiscover request
  - [ ] if autodiscover account failed to connect to server, run autodiscover again
+ - [ ] use full server url from autodiscover, not just the FQDN part
  - [ ] check all wbxml for xml violations
  - [ ] impr. guessing of timezone (currently only the offset is used, map names somehow?)
  - [ ] improve invites
