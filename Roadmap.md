@@ -9,7 +9,7 @@
  - [x] rewrite account manager to work with TB60
  - [x] update OPTIONS periodically
  - [x] autodiscover: parallelize request
- - [ ] autodiscover: fix user redirect
+ - [x] autodiscover: fix user redirect
  - [ ] autodiscover: if autodiscover account failed to connect to server, run autodiscover again
  - [ ] autodiscover: use full server url from autodiscover, not just the FQDN part
  - [ ] check all wbxml for xml violations
