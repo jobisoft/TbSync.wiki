@@ -10,11 +10,12 @@
  - [x] update OPTIONS periodically
  - [x] autodiscover: parallelize request
  - [x] autodiscover: fix user redirect
- - [ ] autodiscover: if autodiscover account failed to connect to server, run autodiscover again
+ - [x] autodiscover: if autodiscover account failed to connect to server, run autodiscover again
  - [ ] autodiscover: use full server url from autodiscover, not just the FQDN part
  - [ ] check all wbxml for xml violations
  - [ ] impr. guessing of timezone (currently only the offset is used, map names somehow?)
  - [ ] improve invites
+ - [ ] can we get rid of redundant type field in changelog?
 
 ### Todo v0.8.x:
  - [ ] rewrite tz-push contact sync code
