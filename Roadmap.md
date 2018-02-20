@@ -8,6 +8,7 @@
  - [x] timezone data object does not set all parameters, unknown yet if that is bad (it is not, see [this](https://github.com/jobisoft/TbSync/commit/a8bb279e2c94941515bccf727c38974df47503d1) commit)
  - [x] rewrite account manager to work with TB60
  - [x] update OPTIONS periodically
+ - [x] get rid of redundant type field in changelog
  - [x] autodiscover: parallelize request
  - [x] autodiscover: fix user redirect
  - [x] autodiscover: if autodiscover account failed to connect to server, run autodiscover again
@@ -15,7 +16,6 @@
  - [ ] check all wbxml for xml violations
  - [ ] impr. guessing of timezone (currently only the offset is used, map names somehow?)
  - [ ] improve invites
- - [ ] can we get rid of redundant type field in changelog?
 
 ### Todo v0.8.x:
  - [ ] rewrite tz-push contact sync code
