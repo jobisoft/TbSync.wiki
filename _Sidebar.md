@@ -1,5 +1,6 @@
 TbSync
 - [Introduction](Home)
+- [Support & feature requests](Support-&-feature-requests)
 - [Bugs, support & feature requests](Support-&-Requests)
 - [Future development (roadmap)](Roadmap)
 
