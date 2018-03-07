@@ -1,5 +1,10 @@
 * [Introduction](Home)
-* [How to get started](How-to-get-started)
 * [Bugs, support & requests](Support-&-Requests)
 * [Roadmap](Roadmap)
-+ [Advanced configurations](Advanced-configurations)
+
+Guides
+- [How to get started](How-to-get-started)
+- [Advanced configurations](Advanced-configurations)
+
+FAQ
+- [What about emails?](What-about-emails%3F)
