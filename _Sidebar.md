@@ -2,7 +2,7 @@ TbSync
 - [Introduction](Home)
 - [Found a bug?](Found-a-bug%3F)
 - [Support & feature requests](Support-&-feature-requests)
-- [Future development (roadmap)](Roadmap)
+- [Roadmap of upcoming features](Roadmap)
 
 Guides
 - [How to get started](How-to-get-started)
