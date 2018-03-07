@@ -1,6 +1,7 @@
-* [Introduction](Home)
-* [Bugs, support & requests](Support-&-Requests)
-* [Roadmap](Roadmap)
+TbSync
+- [Introduction](Home)
+- [Bugs, support & feature requests](Support-&-Requests)
+- [Future development (roadmap)](Roadmap)
 
 Guides
 - [How to get started](How-to-get-started)
