@@ -35,5 +35,5 @@
 
 ### Others:
  - [ ] Make TBSync/Exchange address book default in Thunderbird ([issue #49](https://github.com/jobisoft/TbSync/issues/49))
- - [ ] Maybe add [support for emails](https://github.com/jobisoft/TbSync/wiki/What-about-emails%3F)
+ - [ ] Maybe add [support for emails](https://github.com/jobisoft/TbSync/wiki/What-about-email-support-via-EAS%3F)
  
