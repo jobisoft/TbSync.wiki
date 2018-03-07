@@ -1,4 +1,4 @@
-The main feature of TbSync is to be able to use contacts, calendars and tasks of Exchange ActiveSync (EAS) accounts in thunderbird. The EAS protocol itself also supports emails and some users have asked to add email support via the TbSync account manager.
+The main feature of TbSync is to synchronize contacts, events and tasks to Thunderbird using Exchange ActiveSync (EAS). The EAS protocol itself also supports emails and some users have asked to add email support via the TbSync account manager.
 
 However, thunderbird is already a very sophisticated email client using the IMAP protocol and I do not know of any email provider, who supports EAS but not IMAP. 
 
