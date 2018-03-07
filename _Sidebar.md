@@ -9,4 +9,4 @@ Guides
 - [Advanced configurations](Advanced-configurations)
 
 FAQ
-- [What about emails?](What-about-emails%3F)
+- [What about email support via EAS?](What-about-email-support-via-EAS%3F)
