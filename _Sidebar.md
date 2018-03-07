@@ -12,4 +12,4 @@ Guides
 
 FAQ
 - [What about email support via EAS?](What-about-email-support-via-EAS%3F)
-- [What about shared calendars?](https://github.com/jobisoft/TbSync/wiki/What-about-shared-calendars%3F)
+- [What about access to shared calendars via EAS?](What-about-access-to-shared-calendars-via-EAS%3F)
