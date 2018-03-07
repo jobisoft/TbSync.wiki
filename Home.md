@@ -1,1 +1,1 @@
-Welcome to the wiki pages of the TbSync Thunderbird AddOn. Please use the navigation on the right side to access the provided information.
+Welcome to the wiki pages of the TbSync Thunderbird Add-On. Please use the navigation on the right side to access the provided information.
