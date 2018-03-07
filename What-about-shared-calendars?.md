@@ -1,0 +1,3 @@
+Access to shared calendars is not part of the EAS protocol. Most of the time they are simply not announced via EAS, and if TbSync is not able to see them, it is not able to synchronize them.
+
+Besides the Exchange ActiveSync protocol (EAS), some provides also support the Exchange WebServices (EWS) protocol, which does support shared calendars. Give it a try...
