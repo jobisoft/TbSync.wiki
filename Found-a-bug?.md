@@ -1,3 +1,3 @@
-First update TbSync to the latest [release](https://github.com/jobisoft/TbSync/releases) (or the latest beta, if there is one) and also update your Thunderbird to the latest standard release. 
+If you have found a bug, there is a chance, that it has been fixed already in the latest release. So, before reporting your bug, I kindly ask you to update TbSync to the latest [release](https://github.com/jobisoft/TbSync/releases) (or the latest beta, if there is one) and also update your Thunderbird to the latest standard release. 
 
-Please also enable debug logging (TbSync Account Manager -> Help). Can you still reproduce the bug? If so, please send me the debug.log.
+Please also enable debug logging (TbSync Account Manager -> Help). If you can still reproduce the bug, please use the issue section to report the bug and send me the bug report via email.
