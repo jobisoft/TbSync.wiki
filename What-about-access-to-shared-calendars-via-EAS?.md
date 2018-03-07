@@ -1,3 +1,3 @@
 Access to shared calendars is not part of the EAS protocol. Most of the time they are simply not announced via EAS, and if TbSync is not able to see them, it is not able to synchronize them.
 
-Besides the Exchange ActiveSync protocol (EAS), some provides also support the Exchange WebServices (EWS) protocol, which does support shared calendars. There are also some Thunderbird AddOns supporting EWS (ExQuilla, Exchange EWS Provider)
+Besides the Exchange ActiveSync protocol (EAS), some providers also support the Exchange WebServices (EWS) protocol, which does support shared calendars. There are also some Thunderbird Add-Ons supporting EWS (ExQuilla, Exchange EWS Provider)
