@@ -3,7 +3,6 @@ TbSync
 - [Found a bug?](Found-a-bug%3F)
 - [Support & feature requests](Support-&-feature-requests)
 - [Roadmap of upcoming features](Roadmap)
-- [You want to support the project?](You-want-to-support-the-project%3F)
 
 Guides
 - [How to get started](How-to-get-started)
