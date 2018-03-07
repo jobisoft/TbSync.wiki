@@ -4,6 +4,7 @@ TbSync is an AddOn for Mozilla Thunderbird, which synchronizes remote contacts, 
 * the global addressbook (a.k.a. GAL or directory) is not yet usable
 * responding to meeting invitations is not fully working
 
+### Compatibility list
 
 TbSync is known to work with the following EAS providers:
 * Outlook.com
