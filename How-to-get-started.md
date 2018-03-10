@@ -6,7 +6,7 @@ The official version might not be the latest release. To get the latest release,
 
 ## Open TbSync account manager
 
-After the Add-On has been installed successfully, the current status of the Add-On is shown in the lower right corner of the main Thunderbird window. A double click on that status field will open the TbSync account manager.
+After the Add-On has been installed successfully, the current status of the Add-On is shown in the lower right corner of the main Thunderbird window. A single click on that status field will open the TbSync account manager.
 
 ![TbSync Account Manager](https://github.com/jobisoft/TbSync/raw/master/screenshots/TbSync_000.png)
 
