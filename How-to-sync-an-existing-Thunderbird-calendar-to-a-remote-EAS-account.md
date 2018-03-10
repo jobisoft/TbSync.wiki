@@ -18,4 +18,4 @@ The following steps describe, how to copy the local calendar "Privat" into a rem
 
 ![TbSync Account Manager](https://github.com/jobisoft/TbSync/raw/master/screenshots/ExportImport_005.PNG)
 
-After the import has finished, sync the account and verify on the server (or on another client) that all events are indeed available on the server. If so, you could hide the original local calendar and only work with the EAS calendar. All local changes to the EAS calendar will by synced to the server and will be available to other clients as well.
+After the import has finished, sync the account and verify on the server (or on another client) that all events are indeed available in the remote EAS account. If so, you could hide the original local calendar and only work with the EAS calendar. All local changes to the EAS calendar will by synced to the server and will be available to other clients as well.
