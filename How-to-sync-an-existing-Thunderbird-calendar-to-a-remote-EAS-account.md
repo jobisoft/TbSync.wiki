@@ -1,4 +1,4 @@
-It is not possible to link local existing calendars directly to a remote EAS account. You have to copy the local calendar into the remote account. Thunderbird provides convenient export/import functions to perform the required copy task. Once the calendar has been synced to the server, you could remove or hide the original local calendar.
+It is not possible to link local existing calendars directly to a remote EAS account. You have to copy the local calendar into the remote EAS account. Thunderbird provides convenient export/import functions to perform the required copy task. Once the calendar has been synced to the server, you could remove or hide the original local calendar.
 
 The following steps describe, how to copy the local calendar "Privat" into a remote EAS account.
 
@@ -14,7 +14,7 @@ The following steps describe, how to copy the local calendar "Privat" into a rem
 
 ![TbSync Account Manager](https://github.com/jobisoft/TbSync/raw/master/screenshots/ExportImport_002.PNG)
 
-... and choose the desired remote calendar as the target:
+... and choose the desired remote EAS calendar as the target:
 
 ![TbSync Account Manager](https://github.com/jobisoft/TbSync/raw/master/screenshots/ExportImport_005.PNG)
 
