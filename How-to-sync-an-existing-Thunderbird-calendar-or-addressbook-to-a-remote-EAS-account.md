@@ -1,13 +1,21 @@
-To sync an existing local Thunderbird calendar to a remote EAS account, you need to perform the following steps:
+It is not possible to link local existing calendars directly to a remote EAS account. You have to copy the local calendar into the remote calendar. Thunderbird provides convenient export/import functions to perform the required copy task. Once the calendar has been synced to the server, you could remove the original local calendar.
 
-1. Setup your EAS account in the TbSync account manager and subscribe the calendar you want to sync your local Thunderbird calendar to. In this example "Kalender (Outlook)"is used.
+The following steps describe, how to copy the local calendar "Privat" into a remote EAS account:
+
+Setup your EAS account in the TbSync account manager and subscribe the calendar you want to sync your local Thunderbird calendar to. In this example "Kalender (Outlook)" is used:
 
 ![TbSync Account Manager](https://github.com/jobisoft/TbSync/raw/master/screenshots/TbSync_005.png)
 
-2. Export your local Thunderbird calendar to an iCalendar file (*.ics). In this example the local calendar "Privat" is used.
+Export the local Thunderbird calendar "Privat" to an iCalendar file (*.ics):
 
 ![TbSync Account Manager](https://github.com/jobisoft/TbSync/raw/master/screenshots/ExportImport_001.PNG)
 
-3. Import that iCalendar file and choose the remote calendar as the target.
+Import that exported iCalendar file again ...
+
+![TbSync Account Manager](https://github.com/jobisoft/TbSync/raw/master/screenshots/ExportImport_002.PNG)
+
+... and choose the desired remote calendar as the target:
 
 ![TbSync Account Manager](https://github.com/jobisoft/TbSync/raw/master/screenshots/ExportImport_005.PNG)
+
+After the import has finished, sync the account and verify on the server (or on another client) that all events are indeed available on the server. If so, you could hide the original local calendar and only work with the EAS calendar. All local changes to the EAS calendar will by synced to the server and will be available to other clients as well.
