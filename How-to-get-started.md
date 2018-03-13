@@ -26,7 +26,7 @@ A fully configured account will look like this:
 
 Below the server settings, there are a few additional settings. They will be described later. 
 
-To connect the account and to initialize synchronization, click on _Connect account_. TbSync will then retrieve and display the list of folders available on the ActiveSync server (the configuration options will be hidden):
+To connect the account and to initialize the synchronization, click on _Connect account_. TbSync will then retrieve and display the list of folders available on the ActiveSync server (the configuration options will be hidden):
 
 ![TbSync Account Manager](https://github.com/jobisoft/TbSync/raw/master/screenshots/TbSync_005.png)
 
