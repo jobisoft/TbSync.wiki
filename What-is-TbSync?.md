@@ -17,7 +17,7 @@ TbSync is known to work with the following EAS providers:
 * Strato Webmail Premium
 
 Furthermore, TbSync is known to work with the following server systems:
-* Microsoft Exchange, if supporting Exchange ActiveSync (EAS), and not only Exchange WebServices (EWS)
+* Microsoft Exchange [_if supporting Exchange ActiveSync (EAS), and not only Exchange WebServices (EWS)_]
 * SOGo
 * Kopano (Zarafa)
 * Horde
