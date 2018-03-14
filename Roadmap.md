@@ -1,6 +1,6 @@
 ### Todo v0.7.x:
  - [x] timezone: fix summer/winter time mixup
- - [ ] timezone: (incomming) improve guessing of timezone (currently only the offset is used), need to obey daylight settings and maybe names
+ - [ ] timezone: (incomming) improve guessing of timezone (currently only the std offset is used), need to obey dst offset as well, maybe names
  - [ ] timezone: (outgoing) parse timezone to get daylightDate and standardDate
  - [ ] check all wbxml for xml violations
  - [ ] improve invites
