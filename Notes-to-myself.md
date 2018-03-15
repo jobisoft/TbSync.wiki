@@ -20,3 +20,18 @@
  - do not use add + modify trick, but a true add, so we can cope with any add
  - Link calendar sync to lightning-sync-button using providerId
  - better separate global strings and functions from  EAS provider strings and functions
+
+### Example Code
+
+            
+```
+           let event = cal.createEvent();
+            event.icalString = "BEGIN:VEVENT\n" + 
+                "DTSTART:" + dtstart + "\n" + 
+                "RRULE:" + rrule + "\n" + 
+                "END:VEVENT";
+
+            let nowDate = new Date();
+            let firstDayOfYear = cal.createDateTime(nowDate.getFullYear() + "0101");
+            let switchdate = event.recurrenceInfo.getNextOccurrence(firstDayOfYear).recurrenceId;
+```
