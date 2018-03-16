@@ -2,7 +2,7 @@
  - [x] timezone: fix summer/winter time mixup
  - [x] timezone: (outgoing) parse timezone to get daylightDate and standardDate
  - [x] timezone: (incomming) check timezone against IANA, windows timezone names and abbreviation
- - [ ] Bug: Task is not including timezone, but sends utc and lokal time -> their offset is current (std or dst based on date) - needs different check
+ - [ ] Bug: Task is not including timezone, but sends utc and local time -> their offset is CURRENT (std or dst based on date) - needs different check
  - [ ] Bug: Outlook sometimes sends just a DtStamp update and nothing more, this however removes the local change identifier and thus local changes are not synced
  - [ ] check all wbxml for xml violations
  - [ ] improve invites
