@@ -5,7 +5,7 @@
  - [x] Bug: Tasks have no timezone, but send utc and local time -> their offset is CURRENT (std or dst based on date)
  - [ ] Bug: Outlook sometimes sends just a DtStamp update and nothing more, this however removes the local change identifier and thus local changes are not synced
  - [ ] check all wbxml for xml violations
- - [ ] improve invites
+
 
 ### Todo v0.8.x:
  - [ ] rewrite tz-push contact sync code
@@ -19,6 +19,7 @@
 
 ### Todo v0.9.x:
  - [ ] add support for global address book (if possible)
+ - [ ] improve handling of invites
  - [ ] think about marking unsyced changes via category
  - [ ] add support for push sync ([heartbeat/ping](https://technet.microsoft.com/en-us/library/ff459598.aspx))
  - [ ] allow write-protect mode (see [issue #50](https://github.com/jobisoft/TbSync/issues/50))
