@@ -6,6 +6,8 @@ Detailed usage descriptions can be found in the _Guides_ section.
 * the global addressbook (a.k.a. GAL or directory) is not yet usable in Thunderbird
 * sending or responding to meeting invitations is not fully working
 
+You may check the current [roadmap](https://github.com/jobisoft/TbSync/wiki/Roadmap) of TbSync, to see what is still missing and what is coming next.
+
 ### Compatibility list
 
 TbSync is known to work with the following EAS providers:
