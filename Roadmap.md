@@ -1,6 +1,8 @@
 ### Todo v0.7.x:
  - [ ] Bug: Outlook sometimes sends just a DtStamp update and nothing more, this however removes the local change identifier and thus local changes are not synced
  - [ ] check all wbxml for xml violations
+ - [ ] fix issue #45
+ - [ ] fix issue #47
 
 
 ### Todo v0.8.x:
