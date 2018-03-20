@@ -5,6 +5,7 @@ Detailed usage descriptions can be found in the _Guides_ section.
 **Note:** This is work in progress and some features have not yet been implemented:
 * the global addressbook (a.k.a. GAL or directory) is not yet usable in Thunderbird
 * sending or responding to meeting invitations is not fully working
+* push sync
 
 You may check the current [roadmap](https://github.com/jobisoft/TbSync/wiki/Roadmap) of TbSync, to see what is still missing and what is coming next.
 
