@@ -8,7 +8,7 @@ Detailed usage descriptions can be found in the _Guides_ section.
 
 You may check the current [roadmap](https://github.com/jobisoft/TbSync/wiki/Roadmap) of TbSync, to see what is still missing and what is coming next.
 
-# Compatibility list
+## Compatibility list
 
 TbSync is known to work with the following EAS providers:
 * Outlook.com
