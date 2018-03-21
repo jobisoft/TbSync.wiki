@@ -3,6 +3,7 @@
  - [ ] check all wbxml for xml violations
  - [ ] fix issue #45
  - [ ] fix issue #47
+ - [ ] fix recurrence support for tasks
 
 
 ### Todo v0.8.x:
