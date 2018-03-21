@@ -24,3 +24,5 @@ Furthermore, TbSync is known to work with the following server systems:
 * SOGo
 * Kopano (Zarafa)
 * Horde
+* Sonicle WebTop
+* Tine 2.0
