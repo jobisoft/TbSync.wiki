@@ -11,5 +11,6 @@ Guides
 - [Advanced configurations](Advanced-configurations)
 
 FAQ
+- [What about self signed certificates?](How-to-use-TbSync-with-self-signed-or-otherwise-untrusted-certificates%3F)
 - [What about email support via EAS?](What-about-email-support-via-EAS%3F)
 - [What about access to shared calendars via EAS?](What-about-access-to-shared-calendars-via-EAS%3F)
