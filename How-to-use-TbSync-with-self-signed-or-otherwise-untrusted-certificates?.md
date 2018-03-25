@@ -6,4 +6,4 @@ It is indeed possible to use TbSync with self signed certificates. You have to a
 * enter the name of your EAS server and click on "Get Certificate".
 * save the exception. 
 
-Another option is to import the certificate of the signing authority (CA or root) into Thunderbird. Instead of going to the "Server" tab, go to the "Certification Authority" tab and import the certificate of the signing authority.
+Another option is to import the certificate of your signing authority (CA or root) into Thunderbird. Instead of going to the "Server" tab, go to the "Certification Authority" tab and import the certificate of your signing authority.
