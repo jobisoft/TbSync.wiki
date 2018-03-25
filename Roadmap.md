@@ -2,8 +2,9 @@
  - [ ] Bug: Outlook sometimes sends just a DtStamp update and nothing more, this however removes the local change identifier and thus local changes are not synced
  - [ ] check all wbxml for xml violations
  - [ ] fix issue #45
- - [ ] fix issue #47
- - [ ] fix recurrence support for tasks
+ - [x] fix issue #47
+ - [x] fix recurrence support for tasks
+ - [ ] add support (or at least do not change) for DeadOccur and Regenerate
 
 
 ### Todo v0.8.x:
