@@ -5,7 +5,7 @@
  - [x] fix issue #47
  - [x] fix recurrence support for tasks
  - [ ] add support (or at least do not change) for DeadOccur and Regenerate
-
+ - [ ] add account sync log
 
 ### Todo v0.8.x:
  - [ ] rewrite tz-push contact sync code
