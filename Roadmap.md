@@ -4,8 +4,10 @@
  - [ ] fix issue #45
  - [x] fix issue #47
  - [x] fix recurrence support for tasks
- - [ ] add support (or at least do not change) for DeadOccur and Regenerate
+ - [x] add option to show account settings without having to disconnect
+ - [ ] add support for DeadOccur and Regenerate (or at least do not change the values) 
  - [ ] add account sync log
+ - [ ] add support to cache selected folders during disable/enable
 
 ### Todo v0.8.x:
  - [ ] rewrite tz-push contact sync code
