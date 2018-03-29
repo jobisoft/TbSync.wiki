@@ -4,6 +4,7 @@
  - [ ] fix issue #45
  - [x] fix issue #47
  - [x] fix recurrence support for tasks
+ - [ ] tasks: TB needs startdate for recurring items, xml could contain no start and no due date -> get it from recurrence
  - [x] add option to show account settings without having to disconnect
  - [ ] add support for DeadOccur and Regenerate (or at least do not change the values) 
  - [x] add support to cache selected folders during disable/enable
