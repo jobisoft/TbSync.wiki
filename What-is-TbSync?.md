@@ -1,4 +1,4 @@
-TbSync is an Add-On for Mozilla Thunderbird, which synchronizes remote contacts, events and tasks to Thunderbird using the **Microsoft Exchange ActiveSync protocol (EAS)**. If you change any of these synchronized items in Thunderbird, they will be changed on the remote server as well (two-way-sync).
+TbSync is an Add-On for Mozilla Thunderbird, which synchronizes remote contacts, events and tasks to Thunderbird using the **Microsoft Exchange ActiveSync protocol (EAS)**. If you change any of these synchronized items in Thunderbird, they will be changed on the remote server as well (two-way sync).
 
 Detailed usage descriptions can be found in the _Guides_ section.
 
@@ -18,6 +18,7 @@ TbSync is known to work with the following EAS providers:
 * Freenet Sync
 * Sync+ (Deutsche Telekom)
 * Strato Webmail Premium
+* Amazon WorkMail using ActiveSync v2.5
 
 Furthermore, TbSync is known to work with the following server systems:
 * Microsoft Exchange [_if supporting Exchange ActiveSync (EAS), and not only Exchange WebServices (EWS)_]
