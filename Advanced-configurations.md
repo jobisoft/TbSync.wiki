@@ -1,4 +1,4 @@
-A few special options cannot be set in TbSync directly, but in the Thunderbird advanced options. You can find them here:
+A few special options cannot be set in TbSync directly and must be set in Thunderbird's advanced options. You can find them here:
 
 <img src="https://github.com/jobisoft/TbSync/raw/master/screenshots/AdvancedConfig.png" width="500"> 
 
@@ -19,7 +19,7 @@ Default: 7
 
 **extensions.tbsync.eas.timeout**
 
-Defines the maximum time to wait for an answer from the server in milliseconds. If that timeout is reached, sync stops with an timeout error.
+Defines the maximum time to wait for an answer from the server, in milliseconds. If that timeout is reached sync stops with an timeout error.
 
 Default: 90000
 ***
