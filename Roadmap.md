@@ -1,13 +1,13 @@
 ### Todo v0.7.x:
  - [x] Bug: Outlook sometimes sends just a DtStamp update and nothing more, this however removes the local change identifier and thus local changes are not synced
- - [ ] check all wbxml for xml violations
- - [ ] fix issue #45
+ - [x] check all wbxml for xml violations (Microsoft support says, order is not important on requests)
  - [x] fix issue #47
  - [x] fix recurrence support for tasks
- - [ ] Bug: tasks and events: TB needs startdate for recurring items, xml could contain no start and no due date -> get it from recurrence
+ - [x] tasks: TB needs startDate for recurring items, copy it from dueDate if missing
  - [x] add option to show account settings without having to disconnect
- - [ ] add support for DeadOccur and Regenerate (or at least do not change the values) 
  - [x] add support to cache selected folders during disable/enable
+ - [ ] add support for DeadOccur and Regenerate (or at least do not change the values) 
+ - [ ] fix issue #45
 
 ### Todo v0.8.x:
  - [ ] rewrite tz-push contact sync code
