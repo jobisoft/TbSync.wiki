@@ -6,6 +6,7 @@
  - [x] tasks: TB needs startDate for recurring items, copy it from dueDate if missing
  - [x] add option to show account settings without having to disconnect
  - [x] add support to cache selected folders during disable/enable
+ - [ ] convert into bootstrap AddOn
  - [ ] add support for DeadOccur and Regenerate (or at least do not change the values) 
  - [ ] fix issue #45
 
