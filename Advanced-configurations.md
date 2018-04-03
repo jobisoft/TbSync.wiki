@@ -29,3 +29,11 @@ Default: 90000
 Defines the maximum items transmitted per request.
 
 Default: 50
+***
+
+**extensions.tbsync.notify4beta**
+
+Enable update notifications in the TbSync account manager for beta versions.
+
+Default: false
+
