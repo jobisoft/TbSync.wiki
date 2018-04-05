@@ -1,3 +1,5 @@
+Features marked with a tick have made it into the latest beta release, but are not yet available in the latest stable release.
+
 ### Todo v0.7.x:
  - [x] Bug: Outlook sometimes sends just a DtStamp update and nothing more, this however removes the local change identifier and thus local changes are not synced
  - [x] check all wbxml for xml violations (Microsoft support says, order is not important on requests)
