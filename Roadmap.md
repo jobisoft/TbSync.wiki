@@ -10,9 +10,9 @@ Features marked with a tick have made it into the latest beta release, but are n
  - [x] add support to cache selected folders during disable/enable
  - [x] convert into bootstrap AddOn
  - [x] notify about updates from github, if mozilla takes to long to release new version
+ - [x] extend caching to name and color of calendar / name of address book
  - [ ] add support for DeadOccur and Regenerate (or at least do not change the values) 
  - [ ] fix issue #45
- - [ ] extend caching to name and color of calendar and maybe organizer
 
 ### Todo v0.8.x:
  - [ ] rewrite tz-push contact sync code
