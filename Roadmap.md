@@ -1,19 +1,6 @@
 Features marked with a tick have made it into the latest beta release, but are not yet available in the latest stable release.
 
 ### Todo v0.7.x:
- - [x] improved UI
- - [x] fixes for Thunderbird 60 & 61
- - [x] add support for status 141
- - [x] Bug: Outlook sometimes sends just a DtStamp update and nothing more, this however removes the local change identifier and thus local changes are not synced
- - [x] check all wbxml for xml violations (Microsoft support says, order is not important on requests)
- - [x] fix issue #47
- - [x] fix recurrence support for tasks
- - [x] tasks: TB needs startDate for recurring items, copy it from dueDate if missing
- - [x] add option to show account settings without having to disconnect
- - [x] add support to cache selected folders during disable/enable
- - [x] convert into bootstrap AddOn
- - [x] notify about updates from github, if mozilla takes to long to release new version
- - [x] extend caching to name and color of calendar / name of address book
  - [ ] add support for DeadOccur and Regenerate (or at least do not change the values) 
  - [ ] fix issue #45
 
