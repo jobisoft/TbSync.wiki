@@ -3,6 +3,10 @@ Features marked with a tick have made it into the latest beta release, but are n
 ### Todo v0.7.x:
  - [ ] add support for DeadOccur and Regenerate (or at least do not change the values) 
  - [ ] fix issue #45
+ - [ ] bring back provision option, to fix kerio (?)
+ - [ ] add option to change password
+ - [ ] add option to disable automatic sync of default folders on first connect
+ - [ ] localize manager
 
 ### Todo v0.8.x:
  - [ ] rewrite tz-push contact sync code
