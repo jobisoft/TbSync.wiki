@@ -3,9 +3,9 @@ Features marked with a tick have made it into the latest beta release, but are n
 ### Todo v0.7.x:
  - [ ] add support for DeadOccur and Regenerate (or at least do not change the values) 
  - [ ] fix issue #45
- - [ ] bring back provision option, to fix kerio (?)
+ - [x] bring back provision option, to fix kerio (?)
  - [ ] add option to change password
- - [ ] add option to disable automatic sync of default folders on first connect
+ - [x] add option to disable automatic sync of default folders on first connect
  - [ ] localize manager
  - [ ] if task and event folder have the same name (on the server), map them into the same lightning calendar (as with SOGo or with any custom setup)
 
