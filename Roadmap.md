@@ -4,7 +4,7 @@ Features marked with a tick have made it into the latest beta release, but are n
  - [ ] add support for DeadOccur and Regenerate (or at least do not change the values) 
  - [ ] fix issue #45
  - [x] bring back provision option, to fix kerio (?)
- - [ ] add option to change password
+ - [ ] fix exchange 2007 issues (password, http 500 on getestimate)
  - [x] add option to disable automatic sync of default folders on first connect
  - [x] localize manager
  - [ ] if task and event folder have the same name (on the server), map them into the same lightning calendar (as with SOGo or with any custom setup)
