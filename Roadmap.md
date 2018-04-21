@@ -2,7 +2,7 @@ Features marked with a tick have made it into the latest beta release, but are n
 
 ### Todo v0.7.x:
  - [ ] add support for DeadOccur and Regenerate (or at least do not change the values) 
- - [ ] fix issue #45
+ - [ ] fix issue #45 (lost attendees, owner)
  - [x] bring back provision option, to fix kerio
  - [ ] fix exchange 2007 issues (password, http 500 on getestimate)
  - [x] add option to disable automatic sync of default folders on first connect
