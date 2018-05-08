@@ -14,7 +14,7 @@ Features marked with a tick have made it into the latest beta release, but are n
  - [ ] categories of outlook.com contacts do not sync
  - [ ] some contact fields cannot be cleared (fix blanks bug also for contacts group, not only for contacts2)
  - [ ] contact lists do not sync
- - [ ] fix S.Proust problem
+ - [x] fix S.Proust problem
  - [ ] bring back extended addressbook fields (#6)
  - [ ] add company field to contacts
  - [ ] try requestIdleCallback()
