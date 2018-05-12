@@ -14,4 +14,4 @@ extensions.tbsync.clientID.type
 extensions.tbsync.clientID.useragent
 ```
 
-But this is considered spoofing and my result in permanent blocking.
+But this is considered spoofing and may result in permanent blocking.
