@@ -2,3 +2,16 @@ The Exchange ActiveSync protocol allows server administrators to limit sync acce
 
 You need to get in touch with the administrator of your server and ask them to allow TbSync. This is the identifier used by TbSync:
 
+```
+DeviceType: TbSync
+UserAgent : Thunderbird ActiveSync Lightning/5.9
+```
+
+You may also try to use custom values for DeviceType and UserAgent by setting these advanced settings:
+
+```
+extensions.tbsync.clientID.type
+extensions.tbsync.clientID.useragent
+```
+
+But this is considered spoofing and my result in permanent blocking.
