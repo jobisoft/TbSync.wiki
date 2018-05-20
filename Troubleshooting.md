@@ -1,6 +1,6 @@
 ### Kerio
 
-The EAS 14.0 implementation of Kerio is broken when it comes to deletes. **Use EAS 2.5!** 
+The EAS 14.0 implementation of Kerio is broken when it comes to deletes. **Use EAS 2.5!** Also Kerio needs the [new sync method](https://github.com/jobisoft/TbSync/wiki/Rewrite-of-tzpush-contact-sync-code).
 
 
 
