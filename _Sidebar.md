@@ -4,14 +4,13 @@ TbSync
 - [Found a bug?](Found-a-bug%3F)
 - [Support & feature requests](Support-&-feature-requests)
 - [Roadmap of upcoming features](Roadmap)
+- [Troubleshooting](Troubleshooting)
+- [Information about rewrite of the TzPush contact sync code](Rewrite-of-tzpush-contact-sync-code)
 
 Guides
 - [How to get started](How-to-get-started)
 - [How to sync an existing Thunderbird calendar to a remote EAS account](How-to-sync-an-existing-Thunderbird-calendar-to-a-remote-EAS-account)
 - [Advanced configurations](Advanced-configurations)
-
-Information
-- [Rewrite of tzpush contact sync code](Rewrite-of-tzpush-contact-sync-code)
 
 FAQ
 - [What is the beta release channel?](What-is-the-beta-release-channel%3F)
