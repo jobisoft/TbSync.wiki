@@ -10,6 +10,9 @@ Guides
 - [How to sync an existing Thunderbird calendar to a remote EAS account](How-to-sync-an-existing-Thunderbird-calendar-to-a-remote-EAS-account)
 - [Advanced configurations](Advanced-configurations)
 
+Information
+- [Rewrite of tzpush contact sync code](Rewrite-of-tzpush-contact-sync-code)
+
 FAQ
 - [What is the beta release channel?](What-is-the-beta-release-channel%3F)
 - [What about self signed certificates?](How-to-use-TbSync-with-self-signed-or-otherwise-untrusted-certificates%3F)
