@@ -10,13 +10,13 @@ Features marked with a tick have made it into the latest beta release, but are n
  - [ ] if task and event folder have the same name (on the server), map them into the same lightning calendar (as with SOGo or with any custom setup)
 
 ### Todo v0.8.x:
- - [ ] rewrite tz-push contact sync code
+ - [x] rewrite tz-push contact sync code
  - [ ] categories of outlook.com contacts do not sync
- - [ ] some contact fields cannot be cleared (fix blanks bug also for contacts group, not only for contacts2)
+ - [x] some contact fields cannot be cleared (fix blanks bug also for contacts group, not only for contacts2)
  - [ ] contact lists do not sync
  - [x] fix S.Proust problem
- - [ ] bring back extended addressbook fields (#6)
- - [ ] add company field to contacts
+ - [x] bring back extended addressbook fields (#6)
+ - [x] add company field to contacts
  - [ ] try requestIdleCallback()
 
 ### Todo v0.9.x:
