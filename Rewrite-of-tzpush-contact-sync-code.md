@@ -6,7 +6,7 @@ That new sync method is done and already part of the latest beta, but not activa
 
 `extensions.tbsync.eas.use_tzpush_contactsync_code = false`
 
-**That setting acts as the default for newly enabled account. So if you want to activate/deactivate the new sync code, you have to change the value AND also have to disable and re-enable your account. This is to prevent users from switching the sync method while syncing.**
+**That setting acts as the default for newly enabled accounts. So if you want to activate/deactivate the new sync method, you have to change the value AND also have to disable and re-enable your account. This is to prevent users from switching the sync method while syncing.**
 
 More information on how to set this advanced configuration options can be found [here](https://github.com/jobisoft/TbSync/wiki/Advanced-configurations#extensionstbsynceasuse_tzpush_contactsync_code).
 
