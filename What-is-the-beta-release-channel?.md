@@ -12,4 +12,4 @@ As long as you are on the beta release channel, I **strongly** recommend to alwa
 
 If you want to stay on the beta release channel even after a new stable version has been released, you can activate the [notify4beta](https://github.com/jobisoft/TbSync/wiki/Advanced-configurations) option.
 
-THe latest beta is also available at the [release](https://github.com/jobisoft/TbSync/releases) page. Download the file calles "tbsync-beta.xpi".
+The latest beta is also available at the [release](https://github.com/jobisoft/TbSync/releases) page. Download and install the file called "tbsync-beta.xpi".
