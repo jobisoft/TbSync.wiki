@@ -11,7 +11,7 @@ Features marked with a tick have made it into the latest beta release, but are n
 
 ### Todo v0.8.x:
  - [x] rewrite tz-push contact sync code
- - [ ] categories of outlook.com contacts do not sync
+ - [!] categories of outlook.com contacts do not sync - WONTFIX - not supported
  - [x] some contact fields cannot be cleared (fix blanks bug also for contacts group, not only for contacts2)
  - [ ] contact lists do not sync
  - [x] fix S.Proust problem
