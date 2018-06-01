@@ -13,17 +13,16 @@ Features marked with a tick have made it into the latest beta release, but are n
  - [x] rewrite tz-push contact sync code
  - [!] categories of outlook.com contacts do not sync - WONTFIX - not supported
  - [x] some contact fields cannot be cleared (fix blanks bug also for contacts group, not only for contacts2)
- - [ ] contact lists do not sync
+ - [!] contact lists do not sync - WONTFIX - not supported, use CategoryManager, which provides category based contact groups
  - [x] fix S.Proust problem
  - [x] bring back extended addressbook fields (#6)
  - [x] add company field to contacts
- - [ ] try requestIdleCallback()
+ - [ ] add support for global address book (if possible)
 
 ### Todo v0.9.x:
- - [ ] add support for global address book (if possible)
+ - [ ] after tzpush is out, use background worker to do the actual syncing
  - [ ] improve handling of invites
  - [ ] add account sync log
- - [ ] think about marking unsyced changes via category
  - [ ] add support for push sync ([heartbeat/ping](https://technet.microsoft.com/en-us/library/ff459598.aspx))
  - [ ] allow write-protect mode (see [issue #50](https://github.com/jobisoft/TbSync/issues/50))
 
