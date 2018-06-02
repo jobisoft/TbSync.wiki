@@ -8,6 +8,7 @@ Features marked with a tick have made it into the latest beta release, but are n
  - [x] add option to disable automatic sync of default folders on first connect
  - [x] localize manager
  - [ ] if task and event folder have the same name (on the server), map them into the same lightning calendar (as with SOGo or with any custom setup)
+ - [ ] disallow throw in process functions (the entire response needs to be processed)
 
 ### Todo v0.8.x:
  - [x] rewrite tz-push contact sync code
