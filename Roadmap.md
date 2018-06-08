@@ -18,7 +18,7 @@ Features marked with a tick have made it into the latest beta release, but are n
  - [x] fix S.Proust problem
  - [x] bring back extended addressbook fields (#6)
  - [x] add company field to contacts
- - [ ] add support for global address book (if possible)
+ - [x] add support for global address book (if possible)
 
 ### Todo v0.9.x:
  - [ ] after tzpush is out, use background worker to do the actual syncing
