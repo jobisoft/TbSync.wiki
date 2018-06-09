@@ -13,7 +13,7 @@ Features marked with a tick have made it into the latest beta release, but are n
 - [ ] issue #80 
 - [ ] issue #85 (?)
 - [ ] debug add for calendars
-- [ ] test sogo (http 500 on revert, do not throw!)
+- [x] test sogo (http 500 on revert, do not throw!)
 - [ ] test zarafa
 - [ ] test exchange
 - [ ] test Sonicle WebTop
