@@ -16,6 +16,7 @@ Features marked with a tick have made it into the latest beta release, but are n
 - [ ] test sogo
 - [ ] test zarafa
 - [ ] test exchange
+- [ ] test Sonicle WebTop
 - [ ] add alert to info users about internal changes (must disable and re-enable all accounts)
 
 
