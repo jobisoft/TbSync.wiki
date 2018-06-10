@@ -5,7 +5,6 @@ TbSync
 - [Support & feature requests](Support-&-feature-requests)
 - [Roadmap of upcoming features](Roadmap)
 - [Troubleshooting](Troubleshooting)
-- [Information about rewrite of the TzPush contact sync code](Rewrite-of-tzpush-contact-sync-code)
 
 Guides
 - [How to get started](How-to-get-started)
