@@ -12,10 +12,10 @@ Features marked with a tick have made it into the latest beta release, but are n
 - [ ] issue #84 
 - [ ] issue #80 
 - [ ] issue #85 (?)
-- [ ] debug add for calendars
+- [x] debug add for calendars
 - [x] test sogo (http 500 on revert, do not throw!)
-- [ ] test zarafa
-- [ ] test exchange
+- [x] test zarafa
+- [x] test exchange
 - [ ] test Sonicle WebTop
 - [ ] add alert to info users about internal changes (must disable and re-enable all accounts)
 
