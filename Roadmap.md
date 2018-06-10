@@ -9,15 +9,15 @@ Features marked with a tick have made it into the latest beta release, but are n
 - [x] bring back extended addressbook fields (#6)
 - [x] add company field to contacts
 - [x] add support for global address book (if possible)
-- [ ] issue #84 
+- [x] issue #84 
 - [ ] issue #80 
-- [ ] issue #85 (?)
 - [x] debug add for calendars
 - [x] test sogo (http 500 on revert, do not throw!)
 - [x] test zarafa
 - [x] test exchange
 - [ ] test Sonicle WebTop
-- [ ] add alert to info users about internal changes (must disable and re-enable all accounts)
+- [x] add alert to info users about internal changes (must disable and re-enable all accounts)
+- [ ] fix UI of contact create dialog
 
 
 ### Todo v0.7.x:
