@@ -1,6 +1,6 @@
 ### Kerio
 
-Kerio needs the [new sync method](https://github.com/jobisoft/TbSync/wiki/Rewrite-of-tzpush-contact-sync-code).
+Kerio needs the the latest beta or TbSync 0.7.8
 
 
 
