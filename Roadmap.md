@@ -10,7 +10,6 @@ Features marked with a tick have made it into the latest beta release, but are n
 - [x] fix S.Proust problem
 - [x] bring back extended addressbook fields (#6)
 - [x] add company field to contacts
-- [x] add support for global address book (if possible)
 - [x] issue #84 
 - [ ] issue #80 
 - [x] debug add for calendars
