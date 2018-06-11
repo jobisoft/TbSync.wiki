@@ -2,7 +2,7 @@ Features marked with a tick have made it into the latest beta release, but are n
 
 ### Todo v0.7.8:
 - [x] rewrite tz-push contact sync code
-- [x] reduced data in debug log
+- [x] reduce user data in debug log
 - [x] search inside an EAS address book also searches the GAL/directory of that EAS account
 - [!] categories of outlook.com contacts do not sync - WONTFIX - not supported
 - [x] some contact fields cannot be cleared (fix blanks bug also for contacts group, not only for contacts2)
