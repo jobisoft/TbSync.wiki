@@ -11,7 +11,7 @@ Features marked with a tick have made it into the latest beta release, but are n
 - [x] bring back extended addressbook fields (#6)
 - [x] add company field to contacts
 - [x] issue #84 
-- [ ] issue #80 
+- [x] issue #80 
 - [x] debug add for calendars
 - [x] test sogo (http 500 on revert, do not throw!)
 - [x] test zarafa
