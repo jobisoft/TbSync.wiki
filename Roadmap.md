@@ -1,15 +1,13 @@
 Features marked with a tick have made it into the latest beta release, but are not yet available in the latest stable release.
 
-### Todo v0.7.x:
+### Todo:
 - [ ] inform user, that contact lists do not sync (use CategoryManager, which provides category based contact groups)
 - [ ] add support for DeadOccur and Regenerate (or at least do not change the values) 
 - [ ] fix issue #45 (lost attendees, owner)
 - [ ] fix exchange 2007 issues (password, http 500 on getestimate)
 - [ ] if task and event folder have the same name (on the server), map them into the same lightning calendar (as with SOGo or with any custom setup)
 - [ ] disallow throw in process functions (the entire response needs to be processed)
-
-### Todo v0.9.x:
-- [ ] after tzpush is out, use background worker to do the actual syncing
+- [ ] after tzpush is out, use background worker to do the actual syncing (or any other multi-thread tech)
 - [ ] improve handling of invites
 - [ ] add account sync log
 - [ ] add support for push sync ([heartbeat/ping](https://technet.microsoft.com/en-us/library/ff459598.aspx))
