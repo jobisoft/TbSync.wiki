@@ -1,6 +1,6 @@
 ### Kerio
 
-Kerio needs the the latest beta or TbSync v0.7.9
+Kerio needs TbSync v0.7.9 or later.
 
 
 
