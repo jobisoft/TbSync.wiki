@@ -37,9 +37,3 @@ Enable update notifications in the TbSync account manager for beta versions.
 
 Default: false
 ***
-
-### extensions.tbsync.eas.use_tzpush_contactsync_code
-
-TbSync uses per default the contact sync code from TzPush (TbSync started as a fork of TzPush and that contact sync code is the last left over). The TzPush contact sync method is hard to maintain and has lots of bugs, so it will be rewritten from scratch for the release of v0.8.
- 
-The most recent version of this new contact sync method is part of the latest beta of the v0.7 branch, but it must be activated by setting _use_tzpush_contactsync_code_ to false.
