@@ -2,7 +2,8 @@ Welcome to the wiki pages of the TbSync Thunderbird Add-On. Please use the navig
 
 If you like TbSync, consider a [donation](https://www.paypal.me/johnbieling). Thanks!
 
-**Note:** This is work in progress and some features have not yet been implemented:
+## This is still work in progress
+Some features have not yet been implemented:
 * sending or responding to meeting invitations is not fully working
 * push sync
 
