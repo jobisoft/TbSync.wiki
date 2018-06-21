@@ -2,7 +2,7 @@ Features marked with a tick have made it into the latest beta release, but are n
 
 ### Todo:
 - [x] inform user, that contact lists do not sync (use CategoryManager, which provides category based contact groups)
-- [ ] disallow throw in process functions (the entire response needs to be processed)
+- [x] disallow throw in process functions (the entire response needs to be processed)
 - [ ] allow write-protect mode (see [issue #50](https://github.com/jobisoft/TbSync/issues/50))
 - [ ] add account sync log
 - [ ] add support for push sync ([heartbeat/ping](https://technet.microsoft.com/en-us/library/ff459598.aspx))
