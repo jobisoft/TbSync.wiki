@@ -3,11 +3,11 @@ Features marked with a tick have made it into the latest beta release, but are n
 ### Todo:
 - [x] inform user, that contact lists do not sync (use CategoryManager, which provides category based contact groups)
 - [x] disallow throw in process functions (the entire response needs to be processed)
+- [x] use some sort of multi-thread tech to keep UI responsive during sync: requestIdleCallback()
 - [ ] allow write-protect mode (see [issue #50](https://github.com/jobisoft/TbSync/issues/50))
 - [ ] add account sync log
 - [ ] add support for push sync ([heartbeat/ping](https://technet.microsoft.com/en-us/library/ff459598.aspx))
 - [ ] if task and event folder have the same name (on the server), map them into the same lightning calendar (as with SOGo or with any custom setup)
-- [ ] after tzpush is out, use background worker to do the actual syncing (or any other multi-thread tech)
 - [ ] add support for DeadOccur and Regenerate (or at least do not change the values) 
 - [ ] fix issue #45 (lost attendees, owner)
 - [ ] fix exchange 2007 issues (password, http 500 on getestimate)
