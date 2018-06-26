@@ -2,6 +2,7 @@ TbSync is an Add-On for Mozilla Thunderbird, which synchronizes remote contacts,
 
 Detailed usage descriptions can be found in the _Guides_ section.
 
+## Known issues and missing features
 **Note:** This is work in progress and some features have not yet been implemented:
 * sending or responding to meeting invitations is not fully working
 * push sync
