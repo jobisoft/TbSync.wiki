@@ -14,4 +14,4 @@ extensions.tbsync.eas.clientID.type
 extensions.tbsync.eas.clientID.useragent
 ```
 
-But this is considered spoofing and may result in permanent blocking. The above setting is used only while creating a new account, it is not possible to change DeviceType or UserAgent of existing accounts.
+But this is considered spoofing and may result in permanent blocking. The above setting is used only while creating a new account, it is not possible to change the DeviceType or the UserAgent of existing accounts.
