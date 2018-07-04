@@ -10,8 +10,8 @@ UserAgent : Thunderbird ActiveSync Lightning/5.9
 You may also try to use custom values for DeviceType and UserAgent by setting these advanced settings:
 
 ```
-extensions.tbsync.clientID.type
-extensions.tbsync.clientID.useragent
+extensions.tbsync.eas.clientID.type
+extensions.tbsync.eas.clientID.useragent
 ```
 
-But this is considered spoofing and may result in permanent blocking.
+But this is considered spoofing and may result in permanent blocking. The above setting is used only while creating a new account, it is not possible to change the client type or useragent of existing accounts.
