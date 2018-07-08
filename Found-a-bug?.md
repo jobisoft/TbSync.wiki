@@ -8,3 +8,4 @@ If you can still reproduce the bug, please:
 2) report the bug by opening an [issue](https://github.com/jobisoft/TbSync/issues?q=is%3Aissue)
 
 3) send me the bug report via email, "TbSync Account Manager -> Help" then click on the icon next to the last line:
+![](https://github.com/jobisoft/TbSync/blob/master/screenshots/TbSync_Send_logs_by_mail.png)
