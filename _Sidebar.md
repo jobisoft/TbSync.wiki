@@ -5,6 +5,7 @@ TbSync
 - [Support & feature requests](Support-&-feature-requests)
 - [Roadmap of upcoming features](Roadmap)
 - [Troubleshooting](Troubleshooting)
+- [API: External provider interface](External-Provider-Interface)
 
 Guides
 - [How to get started](How-to-get-started)
