@@ -1,6 +1,6 @@
 TbSync has been designed to support multiple sync providers, not only Exchange ActiveSync (EAS). It has an interface so that other extension can hook into TbSync to add alternative sync providers.
 
-An example implementation is the prototype of the **EWS-4-TbSync extension**, with its actual [implementation of the interface](https://github.com/jobisoft/EWS-4-TbSync/blob/v0.1/content/ews.js).
+An example implementation is the prototype of the **EWS-4-TbSync extension**, with its actual [implementation of the interface](https://github.com/jobisoft/EWS-4-TbSync/blob/v0.2/content/ews.js).
 
 By hooking into TbSync, the external provider extension can use the UI of TbSync to manage accounts and does not need to implement this on its own. Furthermore the general sync process is managed by TbSync. The external provider extension just needs to implement the raw sync methods, the actual server communication.
 
