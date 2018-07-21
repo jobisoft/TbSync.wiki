@@ -1,16 +1,17 @@
-To get the latest version of TbSync extension you have 2 solutions: either install it for the *.xpi file or update TbSync when a new version is available.
+You can find the latest version of TbSync (*.xpi file) at the [release](https://github.com/jobisoft/TbSync/releases) page of this project.
 
 **Note:** Stable versions usually have 3 levels (like v0.7.6) and beta versions have 4 levels (like v0.7.6.1).
 
-# First installation of TbSync
-
-You can find the latest version of TbSync (*.xpi file) at the [release](https://github.com/jobisoft/TbSync/releases) page of this project.
-
 Check the [_How to get started_ guide](https://github.com/jobisoft/TbSync/wiki/How-to-get-started) for installation and usage instructions.
 
-# Updating an existing TbSync install
+#### Updating an existing TbSync install
 
-Updating TbSync is very easy. When a new version is available you are warned by a message displayed in the bottom right corner of Thunderbird. Then it's just a 3 steps install:
-* open TbSync
-* go to last tab
-* click the new version link to launch the update process ... you're done!
+When a new version is available there will be an upsate notification in the bottom right corner of Thunderbird.
+
+![statusbar update notification](https://raw.githubusercontent.com/jobisoft/TbSync/master/screenshots/update_notification_statusbar.png)
+
+If you open the TbSync account manager, you will see an additional update button:
+
+![update button in TbSync](https://raw.githubusercontent.com/jobisoft/TbSync/master/screenshots/update_notification.png)
+
+Click on the link of the new version to initiate the update process.
