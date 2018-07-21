@@ -4,7 +4,7 @@ You can find the latest version of TbSync (*.xpi file) at the [release](https://
 
 ### Updating an existing TbSync install
 
-When a new version is available there will be an upsate notification in the bottom right corner of Thunderbird.
+When a new version is available there will be an update notification in the bottom right corner of Thunderbird.
 
 ![statusbar update notification](https://raw.githubusercontent.com/jobisoft/TbSync/master/screenshots/update_notification_statusbar.png)
 
@@ -12,4 +12,4 @@ If you open the TbSync account manager, you will see an additional update button
 
 ![update button in TbSync](https://raw.githubusercontent.com/jobisoft/TbSync/master/screenshots/update_notification.png)
 
-Click on the link of the new version to initiate the update process.
+Open the update page and click on the link of the new version to initiate the update process.
