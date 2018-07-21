@@ -2,7 +2,7 @@ You can find the latest version of TbSync (*.xpi file) at the [release](https://
 
 **Note:** Stable versions usually have 3 levels (like v0.7.6) and beta versions have 4 levels (like v0.7.6.1).
 
-### Updating an existing TbSync install
+## Updating an existing TbSync install
 
 When a new version is available there will be an update notification in the bottom right corner of Thunderbird.
 
