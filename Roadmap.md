@@ -14,6 +14,8 @@ Features marked with a tick have made it into the latest beta release, but are n
 - [ ] fix issue #45 (lost attendees, owner)
 - [ ] fix exchange 2007 issues (password, http 500 on getestimate)
 - [ ] improve handling of invites
+- [ ] add cardbook support
+- [ ] check capabilities.alarms.maxCount and capabilities.attachments.supported
 
 ### Others:
 - [ ] Make TBSync/Exchange address book default in Thunderbird ([issue #49](https://github.com/jobisoft/TbSync/issues/49))
