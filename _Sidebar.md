@@ -8,7 +8,7 @@ TbSync
 
 Guides
 - [How to get started](How-to-get-started)
-- [How to sync an existing Thunderbird calendar to a remote EAS account](How-to-sync-an-existing-Thunderbird-calendar-to-a-remote-EAS-account)
+- [How to sync an existing Thunderbird calendar to a remote account](How-to-sync-an-existing-Thunderbird-calendar-to-a-remote-account)
 - [Advanced configurations](Advanced-configurations)
 
 FAQ
