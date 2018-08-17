@@ -1,4 +1,8 @@
-TbSync is an Add-On for Mozilla Thunderbird, which synchronizes remote contacts, events and tasks to Thunderbird using the **Microsoft Exchange ActiveSync protocol (EAS)**. If you change any of these synchronized items in Thunderbird, they will be changed on the remote server as well (two-way sync).
+TbSync is an Add-On for Mozilla Thunderbird, which synchronizes remote contacts, events and tasks to Thunderbird. The following servers are supported:
+* Microsoft Exchange ActiveSync (EAS)**
+* sabre/dav (CalDAV & CardDAV)
+
+If you change any of the synchronized items in Thunderbird, they will be changed on the remote server as well (two-way sync).
 
 Detailed usage descriptions can be found in the _Guides_ section.
 
@@ -9,7 +13,7 @@ Detailed usage descriptions can be found in the _Guides_ section.
 
 You may check the current [roadmap](https://github.com/jobisoft/TbSync/wiki/Roadmap) of TbSync, to see what is still missing and what is coming next.
 
-## Compatibility list
+## Compatibility list for EAS
 
 TbSync is known to work with the following EAS providers:
 * Outlook.com
@@ -27,3 +31,11 @@ Furthermore, TbSync is known to work with the following server systems:
 * Horde
 * Sonicle WebTop
 * Tine 2.0
+
+## Compatibility list for sabre/dav
+
+TbSync is known to work with the following CalDAV/CardDAV servers:
+* sabre/dav
+* ownCloud
+* Nextcloud
+
