@@ -3,6 +3,23 @@ A few special options cannot be set in TbSync directly and must be set in Thunde
 <img src="https://github.com/jobisoft/TbSync/raw/master/screenshots/AdvancedConfig.png" width="500"> 
 
 ***
+# General options
+
+### extensions.tbsync.timeout
+
+Defines the maximum time to wait for an answer from the server, in milliseconds. If that timeout is reached sync stops with an timeout error.
+
+Default: 90000
+
+***
+
+### extensions.tbsync.notify4beta
+
+Enable update notifications in the TbSync account manager for beta versions.
+
+Default: false
+
+# Options for Exchange ActiveSync
 
 ### extensions.tbsync.eas.synclimit
 
@@ -17,23 +34,11 @@ Defines how many old events should be synced from the server to Thunderbird. The
 Default: 7
 ***
 
-### extensions.tbsync.eas.timeout
 
-Defines the maximum time to wait for an answer from the server, in milliseconds. If that timeout is reached sync stops with an timeout error.
-
-Default: 90000
-***
 
 ### extensions.tbsync.eas.maxitems
 
 Defines the maximum items transmitted per request.
 
 Default: 50
-***
 
-### extensions.tbsync.notify4beta
-
-Enable update notifications in the TbSync account manager for beta versions.
-
-Default: false
-***
