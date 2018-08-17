@@ -16,7 +16,9 @@ There is not much to see until some accounts have been defined. Open the _accoun
 
 ![TbSync Account Manager](https://raw.githubusercontent.com/jobisoft/TbSync/master/screenshots/autodiscover.png)
 
-Choose a name to identify the ActiveSync account, enter the user name (probably an email address) and your password. Most ActiveSync servers support an **automated configuration** process called Autodiscover. If this is not working for your ActiveSync account then you'll have to select **custom configuration** and enter the server details by yourself. 
+Choose a name to identify the new account, enter the user name (for EAS that is probably an email address) and your password. 
+
+**Note for ActiveSync:** Most ActiveSync servers support an *automated configuration* process called Autodiscover. If this is not working for your ActiveSync account then you'll have to select *custom configuration* and enter the server details by yourself. 
 
 A fully-configured account will look like this:
 
@@ -24,7 +26,7 @@ A fully-configured account will look like this:
 
 Below the server settings are a few additional settings which should be self explanatory. 
 
-To connect the account and to initialize the synchronization, click on _Connect account_. TbSync will then retrieve and display the list of folders available on the ActiveSync server (the configuration options will be hidden):
+To connect the account and to initialize the synchronization, click on _Connect account_. TbSync will then retrieve and display the list of folders available on the server (the configuration options will be hidden):
 
 ![TbSync Account Manager](https://github.com/jobisoft/TbSync/raw/master/screenshots/TbSync_005.png)
 
