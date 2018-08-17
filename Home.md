@@ -2,4 +2,4 @@ Welcome to the wiki pages of the TbSync Thunderbird Add-On. Please use the navig
 
 If you like TbSync, consider a [donation](https://www.paypal.me/johnbieling). Thanks!
 
-**If you want to start using TbSync right away, read the [How-To-Get-Started-Guide](https://github.com/jobisoft/TbSync/wiki/How-to-get-started).**
+**If you want to start using TbSync right away, read the [How-To-Get-Started guide](https://github.com/jobisoft/TbSync/wiki/How-to-get-started).**
