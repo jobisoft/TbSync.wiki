@@ -12,7 +12,7 @@ After the Add-On has been installed successfully, the current status of the Add-
 
 ![TbSync Account Manager](https://github.com/jobisoft/TbSync/raw/master/screenshots/TbSync_001.png)
 
-There is not much to see until some accounts have been defined. Click on the + symbol to add a new account.
+There is not much to see until some accounts have been defined. Open the _account actions_ menu in the lower left corner to add a new account.
 
 ![TbSync Account Manager](https://raw.githubusercontent.com/jobisoft/TbSync/master/screenshots/autodiscover.png)
 
@@ -22,7 +22,7 @@ A fully-configured account will look like this:
 
 ![TbSync Account Manager](https://github.com/jobisoft/TbSync/raw/master/screenshots/TbSync_004.png)
 
-Below the server settings are a few additional settings which will be described later. 
+Below the server settings are a few additional settings which should be self explanatory. 
 
 To connect the account and to initialize the synchronization, click on _Connect account_. TbSync will then retrieve and display the list of folders available on the ActiveSync server (the configuration options will be hidden):
 
