@@ -4,7 +4,7 @@ TbSync
 - [Found a bug?](Found-a-bug%3F)
 - [Support & feature requests](Support-&-feature-requests)
 - [Roadmap of upcoming features](Roadmap)
-- [Troubleshooting](Troubleshooting)
+- [Troubleshooting (Exchange ActiveSync)](roubleshooting-(Exchange-ActiveSync))
 - [API: External provider interface](External-Provider-Interface)
 
 Guides
