@@ -32,9 +32,9 @@ Furthermore, TbSync is known to work with the following server systems:
 * Sonicle WebTop
 * Tine 2.0
 
-## Compatibility list for sabre/dav
+## Compatibility list for sabre/dav (CalDAV & CardDAV)
 
-TbSync is known to work with the following CalDAV/CardDAV servers:
+TbSync is known to work with the following servers:
 * sabre/dav
 * ownCloud
 * Nextcloud
