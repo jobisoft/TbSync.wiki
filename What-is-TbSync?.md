@@ -34,8 +34,13 @@ Furthermore, TbSync is known to work with the following server systems:
 
 ## Compatibility list for sabre/dav (CalDAV & CardDAV)
 
-TbSync is known to work with the following servers:
+TbSync is known to work with the following service providers:
+* fruux.com
+* gmx.de
+* posteo.de
+* mailbox.org
+
+Furthermore, TbSync is known to work with the following server systems:
 * sabre/dav
 * ownCloud
 * Nextcloud
-
