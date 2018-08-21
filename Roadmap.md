@@ -1,11 +1,6 @@
 Features marked with a tick have made it into the latest beta release, but are not yet available in the latest stable release.
 
 ### Todo:
-- [x] inform user, that contact lists do not sync (use CategoryManager, which provides category based contact groups)
-- [x] disallow throw in process functions (the entire response needs to be processed)
-- [x] use some sort of multi-thread tech to keep UI responsive during sync: requestIdleCallback()
-- [x] true autocomplete of GAL/directory while typing address in message composer
-- [x] a dismissed alarm should not set an item to modified (fixed in TB 60)
 - [ ] allow write-protect mode (see [issue #50](https://github.com/jobisoft/TbSync/issues/50))
 - [ ] add account sync log
 - [ ] add support for push sync ([heartbeat/ping](https://technet.microsoft.com/en-us/library/ff459598.aspx))
