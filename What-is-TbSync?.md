@@ -44,3 +44,4 @@ Furthermore, TbSync is known to work with the following server systems:
 * sabre/dav
 * ownCloud
 * Nextcloud
+* SOGo
