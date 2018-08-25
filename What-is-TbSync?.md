@@ -23,6 +23,7 @@ TbSync is known to work with the following EAS providers:
 * Sync+ (Deutsche Telekom)
 * Strato Webmail Premium
 * Amazon WorkMail using ActiveSync v2.5
+* mailbox.org
 
 Furthermore, TbSync is known to work with the following server systems:
 * Microsoft Exchange [_if supporting Exchange ActiveSync (EAS), and not only Exchange WebServices (EWS)_]
@@ -31,6 +32,8 @@ Furthermore, TbSync is known to work with the following server systems:
 * Horde
 * Sonicle WebTop
 * Tine 2.0
+* Kerio
+* Zoho (EAS 2.5)
 
 ## Compatibility list for sabre/dav (CalDAV & CardDAV)
 
