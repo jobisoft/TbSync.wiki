@@ -5,6 +5,14 @@ A few special options cannot be set in TbSync directly and must be set in Thunde
 ***
 # General options
 
+### extensions.tbsync.updateCheckInterval
+
+Defines how often TbSync should do a side-channel-update-check on `github.com` and/or `tbsync.jobisoft.de`. If set to zero, checks are disabled, also the initial check during startup. This value does not change the standard behaviour to check for updates at addons.thunderbird.net.
+
+Default: 6 (hours)
+
+***
+
 ### extensions.tbsync.timeout
 
 Defines the maximum time to wait for an answer from the server, in milliseconds. If that timeout is reached sync stops with an timeout error.
