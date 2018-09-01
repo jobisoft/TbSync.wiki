@@ -1,5 +1,5 @@
 TbSync is an Add-On for Mozilla Thunderbird, which synchronizes remote contacts, events and tasks to Thunderbird. The following servers are supported:
-* Microsoft Exchange ActiveSync (EAS)
+* Microsoft Exchange ActiveSync (EAS v2.5 & v14.0)
 * sabre/dav (CalDAV & CardDAV)
 
 If you change any of the synchronized items in Thunderbird, they will be changed on the remote server as well (two-way sync).
