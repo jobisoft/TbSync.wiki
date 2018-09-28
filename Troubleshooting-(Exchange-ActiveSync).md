@@ -16,6 +16,8 @@ Outlook.com does not sync contact categories. There is nothing I can do about th
 
 ### Microsoft Exchange Server (and maybe other Microsoft servers like Office365)
 
+**This should be fixed with version 0.7.16 or later!**
+
 Sometimes a fresh install of TbSync is not syncing any entries from the server to Thunderbird without throwing an error message, even though there are entries on the server.
 
 It has been observed, that it needs some time, before server from Microsoft accept TbSync as a client. Set auto sync to 10min and just let it sit there for a day/night.
