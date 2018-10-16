@@ -3,6 +3,8 @@ Features marked with a tick have made it into the latest beta release, but are n
 ### Todo:
 - [ ] UI tabs
 - [ ] OOF
+- [ ] unsubscribe on delete
+- [ ] check short birthday dates
 - [ ] allow write-protect mode (see [issue #50](https://github.com/jobisoft/TbSync/issues/50))
 - [ ] allow to set email identity
 - [ ] add account sync log
