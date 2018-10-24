@@ -1,5 +1,3 @@
-Servers may reject items for multiple reasons, listed below.
-
 ## Forbidden Tasks item in Calendar folder
 
 This is not an error, it is an instruction :-)
@@ -11,6 +9,7 @@ Thunderbird however does not have this limitation when it comes to tasks and eve
 The error message tells you, that there are tasks in a lightning calender, which you want to sync to an EAS calendar folder. You have to move these tasks to another lightning calendar, which you sync to an EAS task folder.
 
 ## Invalid item!
+Servers may throw this error for multiple reasons:
 
 1. You are trying to add an event to a shared calendar of a Microsoft Server (Office 365, outlook.com, ...) and the owner has not granted you "private" rights: You can only add events to that calendar which have a public privacy setting.
 
