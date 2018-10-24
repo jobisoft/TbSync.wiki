@@ -1,6 +1,16 @@
-This error can have multiple reasons:
+Servers may reject items for multiple reasons, listed below.
 
-## # Invalid item! Mandatory fields missing? Dublicate item?
+## Forbidden Tasks item in Calendar folder
+
+This is not an error, it is an instruction :-)
+
+The issue is as follows: EAS has separate "containers" for contacts, tasks and events. EAS calls these containers "folders". It is not possible to have mixed folders, which means you cannot add a task to an EAS calendar folder (and the other way around).
+
+Thunderbird however does not have this limitation when it comes to tasks and events,  Thunderbird Lightning has only one type of container, a "calendar", which can store both. Such a mixed calendar cannot be synced. Before I added this check, the "wrong" items were either ignored or converted - which is both bad.
+
+The error message tells you, that there are tasks in a lightning calender, which you want to sync to an EAS calendar folder. You have to move these tasks to another lightning calendar, which you sync to an EAS task folder.
+
+## Invalid item!
 
 1. You are trying to add an event to a shared calendar of a Microsoft Server (Office 365, outlook.com, ...). You must set its privacy setting to "Public".
 
