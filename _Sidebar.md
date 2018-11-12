@@ -1,5 +1,5 @@
 TbSync
-- [Get the latest version of TbSync](Get-the-latest-TbSync-version)
+- [Get the latest version](Get-the-latest-TbSync-version)
 - [Found a bug?](Found-a-bug%3F)
 - [Support & feature requests](Support-&-feature-requests)
 - [Roadmap of upcoming features](Roadmap)
