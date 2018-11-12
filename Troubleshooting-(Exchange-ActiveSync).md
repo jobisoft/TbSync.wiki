@@ -1,7 +1,3 @@
-### Kerio
-
-Kerio needs TbSync v0.7.9 or later.
-
 ### mailbox.org
 
 For some strange reason mailbox.org accounts only work, if the server url is changed to _dav.mailbox.org_ (the one received via autodiscover does not work). There is an entry in the [user forum](https://userforum.mailbox.org/topic/thunderbird-activesync-client-anscheinend-von-mailbox-org-geblocked) about this issue.
