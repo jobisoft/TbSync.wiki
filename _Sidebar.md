@@ -16,5 +16,4 @@ FAQ (EAS)
 - [What if TbSync is blocked by my server?](What-if-TbSync-is-blocked-by-my-server%3F)
 
 FAQ (general)
-- [What is the beta release channel?](What-is-the-beta-release-channel%3F)
 - [What about self signed certificates?](How-to-use-TbSync-with-self-signed-or-otherwise-untrusted-certificates%3F)
