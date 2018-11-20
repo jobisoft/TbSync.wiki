@@ -4,6 +4,10 @@ TbSync
 - [Support & feature requests](Support-&-feature-requests)
 - [Roadmap of upcoming features](Roadmap)
 
+Providers
+- [CalDAV & CardDAV](https://github.com/jobisoft/DAV-4-TbSync/wiki)
+- [ActiveSync](https://github.com/jobisoft/EAS-4-TbSync/wiki)
+
 Guides
 - [How to get started](How-to-get-started)
 - [How to sync an existing Thunderbird calendar to a remote account](How-to-sync-an-existing-Thunderbird-calendar-to-a-remote-account)
