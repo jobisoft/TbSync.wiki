@@ -1,1 +1,0 @@
-The beta release channel has to be removed to comply with Mozilla policy. It is being replaced by releasing beta version via the self-hosted mechanism and you will get updated to each new released beta, until the next stable has been released.
