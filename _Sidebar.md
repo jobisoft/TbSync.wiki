@@ -5,7 +5,7 @@ TbSync
 - [Roadmap of upcoming features](Roadmap)
 
 Providers
-- [CalDAV & CardDAV](https://github.com/jobisoft/DAV-4-TbSync/wiki)
+- [CalDAV & CardDAV](https://github.com/jobisoft/DAV-4-TbSync/wiki/About:-Provider-for-CalDAV-&-CardDAV)
 - [ActiveSync](https://github.com/jobisoft/EAS-4-TbSync/wiki)
 
 Guides
