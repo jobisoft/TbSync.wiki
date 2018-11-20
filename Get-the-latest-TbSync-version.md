@@ -1,1 +1,1 @@
-TbSync is hosted on [addons.thunderbird.net (ATN)](https://addons.mozilla.org/de/thunderbird/addon/tbsync/) and you can install it by simply searching for "TbSync" in the Thunderbird Add-On Manager.
+TbSync is hosted on [addons.thunderbird.net](https://addons.mozilla.org/de/thunderbird/addon/tbsync/) (a.k.a. ATN) and you can install it by simply searching for "TbSync" in the Thunderbird Add-On Manager.
