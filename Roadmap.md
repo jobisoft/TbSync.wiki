@@ -4,11 +4,11 @@ Features marked with a tick have made it into the latest beta release, but are n
 - [ ] UI tabs
 - [ ] OOF
 - [x] unsubscribe on delete
-- [ ] check short birthday dates
+- [x] check short birthday dates
 - [ ] allow write-protect mode (see [issue #50](https://github.com/jobisoft/TbSync/issues/50))
 - [ ] allow to set email identity
 - [ ] add account sync log
-- [ ] rewrite network code (fetch -> nsIChannel)
+- [x] rewrite network code (fetch -> nsIChannel)
 - [ ] add cardbook support
 - [ ] add support for push sync ([heartbeat/ping](https://technet.microsoft.com/en-us/library/ff459598.aspx))
 
