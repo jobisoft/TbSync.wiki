@@ -1,4 +1,5 @@
 TbSync
+- [About](https://github.com/jobisoft/TbSync/wiki/About:-TbSync)
 - [Get the latest version](Get-the-latest-TbSync-version)
 - [Found a bug?](Found-a-bug%3F)
 - [Support & feature requests](Support-&-feature-requests)
