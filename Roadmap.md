@@ -1,7 +1,7 @@
 Features marked with a tick have made it into the latest beta release, but are not yet available in the latest stable release.
 
 ### Todo:
-- [ ] UI tabs
+- [x] UI tabs
 - [ ] OOF
 - [x] unsubscribe on delete
 - [x] check short birthday dates
