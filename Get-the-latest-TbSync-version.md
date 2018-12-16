@@ -5,7 +5,7 @@ TbSync is hosted on [addons.thunderbird.net](https://addons.mozilla.org/de/thund
 ## Beta Release Channel 
 I also maintain a beta release channel, with the latest features which have not yet been released to ATN. Since it is not possible to mix beta releases and stable releases of the different TbSync modules, I created a TbsyncBetaInstaller, which will update/install all modules to the current beta.
 
-[TbsyncBetaInstaller.xpi](https://tbsync.jobisoft.de)
+[TbsyncBetaInstaller.xpi](https://tbsync.jobisoft.de/TbSyncBetaInstaller.xpi)
 
 Save this file to disk and install it in the Thunderbird add-on manager: Click on the gear icon and select "install from file":
 ![](https://raw.githubusercontent.com/jobisoft/TbSync/master/screenshots/install-from-file.PNG)
