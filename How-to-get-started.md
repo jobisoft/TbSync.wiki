@@ -1,10 +1,10 @@
-The TbSync Add-On is listed in the [Thunderbird Add-On repository](https://addons.thunderbird.net/addon/tbsync/). To install the official version of TbSync, open Mozilla Thunderbird, go to the add-on page and search for "TbSync". Install TbSync from the results list.
+The TbSync add-on is listed in the [Thunderbird add-on repository](https://addons.thunderbird.net/addon/tbsync/). To install the official version of TbSync, open Mozilla Thunderbird, go to the add-on page and search for "TbSync". Install TbSync from the results list.
 
 The official (stable) version might not be the latest release. To get the latest features, you may try the [latest beta](https://github.com/jobisoft/TbSync/wiki/Get-the-latest-TbSync-version#beta-release-channel).
 
 ## Open TbSync account manager
 
-After the Add-On has been installed successfully, the current status of the Add-On is shown in the lower right corner of the main Thunderbird window. A single click on that status field will open the TbSync account manager.
+After the add-on has been installed successfully, the current status of the add-on is shown in the lower right corner of the main Thunderbird window. A single click on that status field will open the TbSync account manager.
 
 ![TbSync Account Manager](https://github.com/jobisoft/TbSync/raw/master/screenshots/TbSync_000.png)
 
