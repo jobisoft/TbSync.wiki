@@ -15,4 +15,8 @@ The result will look like this:
 
 ![](https://raw.githubusercontent.com/jobisoft/TbSync/master/screenshots/beta-release-channel.PNG)
 
-The modules will update themselves as usually once per day, but not from ATN but from my own server. You can enforce an update by selecting "check for updates" from the gear menu. Once a new stable release is out, beta users will be switched back to the standard release from ATN.
+The modules will update themselves as usually once per day, but not from ATN but from my own server. You can enforce an update by selecting "check for updates" from the gear menu:
+
+![](https://raw.githubusercontent.com/jobisoft/TbSync/master/screenshots/update-addon.PNG)
+
+Once a new stable release is out, beta users will be switched back to the standard release from ATN.
