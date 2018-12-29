@@ -7,6 +7,8 @@ I also maintain a beta release channel hosted on my own server, witch includes t
 
 https://tbsync.jobisoft.de/TbSyncBetaInstaller.xpi
 
+_For experts: The BetaInstaller [downloads and installs](https://github.com/jobisoft/TbSync/blob/TSyncBetaInstaller/bootstrap.js#L29-L35) all modules found in the [/beta](https://tbsync.jobisoft.de/beta/) subfolder._
+
 Save this file to disk and install it in the Thunderbird add-on manager: Click on the gear icon and select "install from file":
 
 ![](https://raw.githubusercontent.com/jobisoft/TbSync/master/screenshots/install-from-file.PNG)
