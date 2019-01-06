@@ -19,8 +19,7 @@
 - [ ] allow write-protect mode (see [issue #50](https://github.com/jobisoft/TbSync/issues/50))
 - [ ] allow to set email identity
 - [ ] EAS: Add support for push sync ([heartbeat/ping](https://technet.microsoft.com/en-us/library/ff459598.aspx))
-
-### Long term Todo:
+- [ ] ---------
 - [ ] if task and event folder have the same name (on the server), map them into the same lightning calendar (as with SOGo or with any custom setup)
 - [ ] add support for DeadOccur and Regenerate (or at least do not change the values) 
 - [ ] fix issue #45 (lost attendees, owner)
