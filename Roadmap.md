@@ -4,18 +4,18 @@
 - [ ] sync after local changes
 - [ ] EAS: 'Local backup of: <calendar> [forced folder resync]' after sync 
 - [ ] DAV: icloud/groups
-
+- [ ] ---------
 - [ ] cardbook support for dav and eas
 - [ ] DAV: sogo/synology (test site)
-
+- [ ] ---------
 - [ ] readonly stuff
- 
+- [ ] ---------
 - [ ] DAV: oauth (google)
 - [ ] DAV: verify connection
-
+- [ ] ---------
 - [ ] check lightning stuff on first usage, instead of in startup?
 - [ ] custom calendar and custom addressbook with sync buttons
-
+- [ ] ---------
 - [ ] allow write-protect mode (see [issue #50](https://github.com/jobisoft/TbSync/issues/50))
 - [ ] allow to set email identity
 - [ ] EAS: Add support for push sync ([heartbeat/ping](https://technet.microsoft.com/en-us/library/ff459598.aspx))
