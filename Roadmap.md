@@ -1,6 +1,4 @@
-### Todo:
-- [ ] better password prompt title
-- [ ] do not ask to remove resource if no target or no changes
+### Todo
 - [ ] sync after local changes
 - [ ] EAS: 'Local backup of: <calendar> [forced folder resync]' after sync 
 - [ ] DAV: icloud/groups
