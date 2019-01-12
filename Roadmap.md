@@ -1,13 +1,12 @@
 ### Todo
-- [ ] sync after local changes
-- [ ] EAS: 'Local backup of: <calendar> [forced folder resync]' after sync 
 - [ ] DAV: icloud/groups
-- [ ] ---------
-- [ ] cardbook support for dav and eas
-- [ ] DAV: sogo/synology (test site)
-- [ ] ---------
 - [ ] DAV: oauth (google)
 - [ ] DAV: verify connection
+- [ ] ---------
+- [ ] TBSYNC: sync after local changes
+- [ ] TBSYNC: cardbook support for dav and eas
+- [ ] EAS: push only if card changed... use TB-to-vCard and EAS-to-vCard
+- [ ] DAV: sogo/synology (test site)
 - [ ] ---------
 - [ ] check lightning stuff on first usage, instead of in startup?
 - [ ] custom calendar and custom addressbook with sync buttons
