@@ -3,9 +3,9 @@
 The official (stable) version of TbSync is hosted on [addons.thunderbird.net](https://addons.thunderbird.net/addon/tbsync/) (a.k.a. ATN) and you can install it by simply searching for "TbSync" in the Thunderbird Add-On Manager.
 
 ## Beta Release Channel 
-I also maintain a beta release channel hosted on my own server, which includes the latest features not yet released to ATN. Since it is not possible to mix beta releases and stable releases of the different TbSync modules, you must install all (!) modules found in the [/beta](https://tbsync.jobisoft.de/beta/) subfolder.
+I also maintain a beta release channel hosted on my own server, which includes the latest features not yet released to ATN. Since it is not possible to mix beta releases and stable releases of the different TbSync modules, you must install all (!) XPI modules found in the [/beta](https://tbsync.jobisoft.de/beta/) subfolder.
 
-Save each file to disk and install them in the Thunderbird add-on manager: Click on the gear icon and select "install from file":
+Save each XPI file to disk and install them in the Thunderbird add-on manager: Click on the gear icon and select "install from file":
 
 ![](https://raw.githubusercontent.com/jobisoft/TbSync/master/screenshots/install-from-file.PNG)
 
