@@ -16,15 +16,21 @@ Another option to open the TbSync account manager is via the "Add-on Options" me
 
 There is not much to see until some accounts have been defined. Open the _account actions_ menu in the lower left corner to add a new account.
 
+### Adding an ActiveSync account
+
+When adding an ActiveSync account, you wil be prompted for the following details:
+
 ![TbSync Account Manager](https://raw.githubusercontent.com/jobisoft/TbSync/master/screenshots/autodiscover.png)
 
-Choose a name to identify the new account, enter the user name (for EAS that is probably an email address) and your password. 
+Choose a name to identify the new account, enter the user name (for ActiveSync that is probably an email address) and your password. 
 
-**Note for ActiveSync:** Most ActiveSync servers support an *automated configuration* process called Autodiscover. If this is not working for your ActiveSync account then you'll have to select *custom configuration* and enter the server details by yourself. 
+**Note** Most ActiveSync servers support an *automated configuration* process called Autodiscover. If this is not working for your ActiveSync account then you'll have to select *custom configuration* and enter the server details by yourself. 
 
 A fully-configured account will look like this:
 
 ![TbSync Account Manager](https://github.com/jobisoft/TbSync/raw/master/screenshots/TbSync_004.png)
+
+### Adding an CalDAV & CardDAV account
 
 Below the server settings are a few additional settings which should be self explanatory. 
 
