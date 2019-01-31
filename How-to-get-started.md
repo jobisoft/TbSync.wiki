@@ -1,4 +1,4 @@
-The TbSync add-on is listed on [addons.thunderbird.net](https://addons.thunderbird.net/addon/tbsync/) (a.k.a. ATN). To install the official version of TbSync, open Mozilla Thunderbird, go to the add-on page and search for "TbSync". Install TbSync from the results list.
+The TbSync add-on is listed on [addons.thunderbird.net](https://addons.thunderbird.net/addon/tbsync/) (a.k.a. ATN). To install the official version of TbSync, open Mozilla Thunderbird, go to the add-on page and search for _TbSync_. Install TbSync from the results list.
 
 The official (stable) version might not be the latest release. To get the latest features, you may try the [latest beta](https://github.com/jobisoft/TbSync/wiki/Get-the-latest-TbSync-version#beta-release-channel).
 
@@ -8,29 +8,37 @@ After the add-on has been installed successfully, the current status of the add-
 
 ![TbSync Account Manager](https://github.com/jobisoft/TbSync/raw/master/screenshots/TbSync_000.png)
 
-Another option to open the TbSync account manager is via the "Add-on Options" menu or the "Synchronization Settings" menu entry.
+Another option to open the TbSync account manager is via the _Add-on Options_ menu or the _Synchronization Settings_ menu entry.
 
 ## Working with the TbSync account manager
 
-There is not much to see until some accounts have been defined. Open the _account actions_ menu in the lower left corner to add a new account.
+There is not much to see until some accounts have been defined. Open the _Account actions_ menu in the lower left corner to add a new account.
 
 ![TbSync Account Manager](https://github.com/jobisoft/TbSync/raw/master/screenshots/TbSync_001.png)
 
 ### Adding an ActiveSync account
 
-When adding an ActiveSync account, you wil be prompted for the following details:
+When adding an ActiveSync account, you will be prompted for the following details:
 
 ![TbSync Account Manager](https://raw.githubusercontent.com/jobisoft/TbSync/master/screenshots/autodiscover.png)
 
 Choose a name to identify the new account, enter the user name (for ActiveSync that is probably an email address) and your password. 
 
-**Note** Most ActiveSync servers support an *automated configuration* process called Autodiscover. If this is not working for your ActiveSync account then you'll have to select *custom configuration* and enter the server details by yourself. 
+**Note** Most ActiveSync servers support an _automated configuration_ process called Autodiscover. If this is not working for your ActiveSync account then you'll have to select _custom configuration_ and enter the server details by yourself. 
+
+### Adding an CalDAV & CardDAV account
+
+When adding an  CalDAV & CardDAV account, you will be prompted to select a server type:
+
+![TbSync Account Manager, adding a DAV account](https://raw.githubusercontent.com/jobisoft/DAV-4-TbSync/master/screenshots/custom-service.PNG)
+
+If your server does not have the discovery service configured, you need to select "_Manual configuration_" and provide the server addresses for your CalDAV and your CardDAV server. 
+ 
+### Optional settings
 
 A fully-configured account will look like this:
 
 ![TbSync Account Manager](https://github.com/jobisoft/TbSync/raw/master/screenshots/TbSync_004.png)
-
-### Adding an CalDAV & CardDAV account
 
 Below the server settings are a few additional settings which should be self explanatory. 
 
