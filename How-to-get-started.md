@@ -26,27 +26,25 @@ Choose any name to identify the new account, enter your user name (for ActiveSyn
 
 **Note:** Most ActiveSync servers support an _automated configuration_ process called Autodiscover. If this is not working for your ActiveSync account then you'll have to select _custom configuration_ and enter the server details by yourself. 
 
-### 2.2 Adding an CalDAV & CardDAV account
+### 2.2 Adding a CalDAV & CardDAV account
 
-When adding an  CalDAV & CardDAV account, you will be prompted to select a server type:
+When adding a CalDAV & CardDAV account, you will be prompted to select a server type:
 
 ![TbSync Account Manager, adding a DAV account](https://raw.githubusercontent.com/jobisoft/DAV-4-TbSync/master/screenshots/discoveryservice.PNG)
 
-If your server does not have the discovery service configured, you need to select "_Manual configuration_" and provide the server addresses for your CalDAV and your CardDAV server. There are also a few pre-defined server configurations to simplify the setup process.
+If your server does not have the discovery service configured, you need to select _Manual configuration_ and provide the server addresses for your CalDAV and your CardDAV server. There are also a few pre-defined server configurations to simplify the setup process. The discovery service works for most self-hosted servers like ownCloud and Nextcloud and you usually only have to provide the base URL like _cloud.mysever.com_.
 
 ### 2.3 Optional settings
 
-A fully-configured account will look like this:
+After the account has been created, it will look as follows:
 
 ![TbSync Account Manager](https://github.com/jobisoft/TbSync/raw/master/screenshots/TbSync_004.png)
 
-Below the server settings are a few additional settings which should be self explanatory. 
-
-To connect the account and to initialize the synchronization, click on _Connect account_. TbSync will then retrieve and display the list of folders available on the server (the configuration options will be hidden):
+Before enabling the account, you may check the settings and the available options, which should be self explanatory. An activated account will display a list of all resources available on your server:
 
 ![TbSync Account Manager](https://github.com/jobisoft/TbSync/raw/master/screenshots/TbSync_005.png)
 
-TbSync supports contact folders, tasks folders and calendar folders. The default folders will be synchronized automatically. To subscribe/unsubscribe a folder, double click on it. 
+TbSync supports contact folders, tasks folders and calendar folders.
 
 The status of each folder will contain the name of the local synchronized item.  In this example, the default calendar of the shown Outlook account has been synchronized to a Thunderbird calendar called _Kalender (Outlook)_ and the default address book has been synchronized to a Thunderbird address book called _Kontakte (Outlook)_. You are free to change these auto-generated names. If you delete one of these local items, they will be recreated during the next synchronization.
 
