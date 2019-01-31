@@ -1,7 +1,5 @@
 ### Todo
-- [ ] DAV: icloud/groups
 - [ ] DAV: oauth (google)
-- [ ] DAV: verify connection
 - [ ] ---------
 - [ ] TBSYNC: sync after local changes
 - [ ] TBSYNC: cardbook support for dav and eas
