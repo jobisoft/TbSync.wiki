@@ -24,7 +24,7 @@ When adding an ActiveSync account, you will be prompted for the following detail
 
 Choose a name to identify the new account, enter the user name (for ActiveSync that is probably an email address) and your password. 
 
-**Note** Most ActiveSync servers support an _automated configuration_ process called Autodiscover. If this is not working for your ActiveSync account then you'll have to select _custom configuration_ and enter the server details by yourself. 
+**Note:** Most ActiveSync servers support an _automated configuration_ process called Autodiscover. If this is not working for your ActiveSync account then you'll have to select _custom configuration_ and enter the server details by yourself. 
 
 ### Adding an CalDAV & CardDAV account
 
