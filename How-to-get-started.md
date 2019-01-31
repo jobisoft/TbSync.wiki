@@ -34,20 +34,20 @@ When adding a CalDAV & CardDAV account, you will be prompted to select a server 
 
 If your server does not have the discovery service configured, you need to select _Manual configuration_ and provide the server addresses for your CalDAV and your CardDAV server. There are also a few pre-defined server configurations to simplify the setup process. The discovery service works for most self-hosted servers like ownCloud and Nextcloud and you usually only have to provide the base URL like _cloud.mysever.com_.
 
-### 2.3 Optional settings
+### 2.3 Activate the new account
 
-After the account has been created, it will look as follows:
+Before enabling the account, you may check the settings and the available options, which should be self explanatory. To enable the account, check the box: 
 
 ![TbSync Account Manager](https://github.com/jobisoft/TbSync/raw/master/screenshots/TbSync_004.png)
 
-Before enabling the account, you may check the settings and the available options, which should be self explanatory. An activated account will display a list of all resources available on your server:
+An activated account will display a list of all resources available on your server:
 
 ![TbSync Account Manager](https://github.com/jobisoft/TbSync/raw/master/screenshots/TbSync_005.png)
 
-TbSync supports contact folders, tasks folders and calendar folders.
+TbSync supports contact, tasks and calendars. Select which resource you want to synchronize and click on _Synchronize now_.
 
-The status of each folder will contain the name of the local synchronized item.  In this example, the default calendar of the shown Outlook account has been synchronized to a Thunderbird calendar called _Kalender (Outlook)_ and the default address book has been synchronized to a Thunderbird address book called _Kontakte (Outlook)_. You are free to change these auto-generated names. If you delete one of these local items, they will be recreated during the next synchronization.
+The status of each resource will contain the name of the local synchronized item.  In this example, the calendar of the shown Outlook account has been synchronized to a Thunderbird calendar called _Kalender (Outlook)_ and the address book has been synchronized to a Thunderbird address book called _Kontakte (Outlook)_. You are free to change these auto-generated names.
 
 ## 3. Keeping your account synchronized
 
-At the moment, TbSync does not support push sync. Changes will only be synchronized, if you click on "Synchronize this account". However, you can enable AutoSync by settings up a sync interval in minutes. TbSync will then synchronize your account automatically.
+At the moment, TbSync does not support push sync. Changes will only be synchronized, if you click on _Synchronize now_. However, you can enable AutoSync by settings up a sync interval in minutes. TbSync will then synchronize your account automatically.
