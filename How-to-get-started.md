@@ -2,7 +2,7 @@ The TbSync add-on is listed on [addons.thunderbird.net](https://addons.thunderbi
 
 The official (stable) version might not be the latest release. To get the latest features, you may try the [latest beta](https://github.com/jobisoft/TbSync/wiki/Get-the-latest-TbSync-version#beta-release-channel).
 
-## Open TbSync account manager
+## 1. Open TbSync account manager
 
 After the add-on has been installed successfully, the current status of the add-on is shown in the lower right corner of the main Thunderbird window. A single click on that status field will open the TbSync account manager.
 
@@ -10,31 +10,31 @@ After the add-on has been installed successfully, the current status of the add-
 
 Another option to open the TbSync account manager is via the _Add-on Options_ menu or the _Synchronization Settings_ menu entry.
 
-## Working with the TbSync account manager
+## 2. Working with the TbSync account manager
 
 There is not much to see until some accounts have been defined. Open the _Account actions_ menu in the lower left corner to add a new account.
 
 ![TbSync Account Manager](https://github.com/jobisoft/TbSync/raw/master/screenshots/TbSync_001.png)
 
-### Adding an ActiveSync account
+### 2.1 Adding an ActiveSync account
 
 When adding an ActiveSync account, you will be prompted for the following details:
 
 ![TbSync Account Manager](https://raw.githubusercontent.com/jobisoft/TbSync/master/screenshots/autodiscover.png)
 
-Choose a name to identify the new account, enter the user name (for ActiveSync that is probably an email address) and your password. 
+Choose any name to identify the new account, enter your user name (for ActiveSync that is probably an email address) and your password. 
 
 **Note:** Most ActiveSync servers support an _automated configuration_ process called Autodiscover. If this is not working for your ActiveSync account then you'll have to select _custom configuration_ and enter the server details by yourself. 
 
-### Adding an CalDAV & CardDAV account
+### 2.2 Adding an CalDAV & CardDAV account
 
 When adding an  CalDAV & CardDAV account, you will be prompted to select a server type:
 
-![TbSync Account Manager, adding a DAV account](https://raw.githubusercontent.com/jobisoft/DAV-4-TbSync/master/screenshots/custom-service.PNG)
+![TbSync Account Manager, adding a DAV account](https://raw.githubusercontent.com/jobisoft/DAV-4-TbSync/master/screenshots/discoveryservice.PNG)
 
-If your server does not have the discovery service configured, you need to select "_Manual configuration_" and provide the server addresses for your CalDAV and your CardDAV server. 
- 
-### Optional settings
+If your server does not have the discovery service configured, you need to select "_Manual configuration_" and provide the server addresses for your CalDAV and your CardDAV server. There are also a few pre-defined server configurations to simplify the setup process.
+
+### 2.3 Optional settings
 
 A fully-configured account will look like this:
 
@@ -50,6 +50,6 @@ TbSync supports contact folders, tasks folders and calendar folders. The default
 
 The status of each folder will contain the name of the local synchronized item.  In this example, the default calendar of the shown Outlook account has been synchronized to a Thunderbird calendar called _Kalender (Outlook)_ and the default address book has been synchronized to a Thunderbird address book called _Kontakte (Outlook)_. You are free to change these auto-generated names. If you delete one of these local items, they will be recreated during the next synchronization.
 
-## Keeping your account synchronized
+## 3. Keeping your account synchronized
 
 At the moment, TbSync does not support push sync. Changes will only be synchronized, if you click on "Synchronize this account". However, you can enable AutoSync by settings up a sync interval in minutes. TbSync will then synchronize your account automatically.
