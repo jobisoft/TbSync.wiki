@@ -8,6 +8,8 @@ After the add-on has been installed successfully, the current status of the add-
 
 ![TbSync Account Manager](https://github.com/jobisoft/TbSync/raw/master/screenshots/TbSync_000.png)
 
+Another option to open the TbSync account manager is via the "Add-on Options" menu or the "Synchronization Settings" menu entry.
+
 ## Working with the TbSync account manager
 
 ![TbSync Account Manager](https://github.com/jobisoft/TbSync/raw/master/screenshots/TbSync_001.png)
