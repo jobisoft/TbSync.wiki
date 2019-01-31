@@ -12,9 +12,9 @@ Another option to open the TbSync account manager is via the "Add-on Options" me
 
 ## Working with the TbSync account manager
 
-![TbSync Account Manager](https://github.com/jobisoft/TbSync/raw/master/screenshots/TbSync_001.png)
-
 There is not much to see until some accounts have been defined. Open the _account actions_ menu in the lower left corner to add a new account.
+
+![TbSync Account Manager](https://github.com/jobisoft/TbSync/raw/master/screenshots/TbSync_001.png)
 
 ### Adding an ActiveSync account
 
