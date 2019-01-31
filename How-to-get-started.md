@@ -36,7 +36,7 @@ If your server does not have the discovery service configured, you need to selec
 
 ### 2.3 Activate the new account
 
-Before enabling the account, you may check the settings and the available options, which should be self explanatory. To enable the account, check the box: 
+Before enabling the account, you may check the settings and the available options, which should be self explanatory.
 
 ![TbSync Account Manager](https://github.com/jobisoft/TbSync/raw/master/screenshots/TbSync_004.png)
 
