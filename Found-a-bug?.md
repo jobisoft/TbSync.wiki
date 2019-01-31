@@ -5,8 +5,8 @@ If you can still reproduce the bug, please do the following to report it:
 
 ![](https://github.com/jobisoft/TbSync/blob/master/screenshots/TbSync_Enable_debug_logging.png)
 
-2) reproduce the bug and [describe your issue](https://github.com/jobisoft/TbSync/issues?q=is%3Aissue)
+2) reproduce the bug
 
-3) Go to "TbSync Account Manager -> Help" and click on the icon next to the last line to send me the bug report via email:
+3) Go to "TbSync Account Manager -> Help" and click on "Create bug report":
 
 ![](https://github.com/jobisoft/TbSync/blob/master/screenshots/TbSync_Send_logs_by_mail.png)
