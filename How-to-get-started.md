@@ -20,7 +20,7 @@ There is not much to see until some accounts have been defined. Open the _Accoun
 
 When adding an ActiveSync account, you will be prompted for the following details:
 
-![TbSync Account Manager](https://raw.githubusercontent.com/jobisoft/TbSync/master/screenshots/autodiscover.png)
+![TbSync Account Manager](https://raw.githubusercontent.com/jobisoft/EAS-4-TbSync/master/screenshots/autodiscover.png)
 
 Choose any name to identify the new account, enter your user name (for ActiveSync that is probably an email address) and your password. 
 
