@@ -6,5 +6,6 @@ TbSync is a central user interface to manage cloud accounts and to synchronize t
 
 **If you want to start using TbSync right away, read the [how-to-get-started guide](https://github.com/jobisoft/TbSync/wiki/How-to-get-started) or browse the _Guides_ section for detailed usage descriptions.**
 
-If you like TbSync and want to support its development, consider a [donation](https://www.paypal.me/johnbieling). Thanks!
+If you like TbSync and want to support its development, consider a [one time donation (paypal)](https://www.paypal.me/johnbieling) or a [more regular support (liberapay)](https://liberapay.com/john.bieling/):
+ Thanks!
 
