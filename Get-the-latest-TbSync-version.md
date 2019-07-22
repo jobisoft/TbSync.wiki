@@ -7,7 +7,7 @@ I also maintain a beta release channel hosted on my own server, which includes t
 
 **If you want to get the latest stuff, I recommend to switch to Thunderbird 68 Beta!**
 
-Since it is not possible to mix beta releases and stable releases of the different TbSync modules, you must install all (!) XPI modules found in the [/beta](https://tbsync.jobisoft.de/beta/) subfolder  In 
+Since it is not possible to mix beta releases and stable releases of the different TbSync modules, you must install all (!) XPI modules found in the [/beta/TB60/](https://tbsync.jobisoft.de/beta/TB60/) or [/beta/TB68/](https://tbsync.jobisoft.de/beta/TB68/) subfolder.
 
 
 
