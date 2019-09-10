@@ -21,7 +21,7 @@ At the end, it should look like this:
 
 I suggest to restart Thunderbird after all modules have been installed.
 
-## Geting updates via the Beta Release Channel 
+## Getting updates via the Beta Release Channel 
 
 The modules will update themselves as usually once per day, but not from ATN but from my own server. You can enforce an update by selecting "check for updates" from the gear menu:
 
