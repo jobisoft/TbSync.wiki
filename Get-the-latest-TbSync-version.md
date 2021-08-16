@@ -2,9 +2,9 @@
 
 The official (stable) version of TbSync is hosted on [addons.thunderbird.net](https://addons.thunderbird.net/addon/tbsync/) (a.k.a. ATN) and you can install it by simply searching for "TbSync" in the Thunderbird Add-On Manager.
 
-## Beta Release Channel 
+## Beta Release Channel for Thunderbird 78
 
-**Currently no longer updated - Standard releases of TbSync supports Thunderbird 91.**
+**Currently no longer updated - The released version on [addons.thunderbird.net](https://addons.thunderbird.net/addon/tbsync/) support Thunderbird 91.**
 
 I also maintain a beta release channel hosted on my own server, which includes the latest features not yet released to ATN. The beta release channel supports Thunderbird 78.
 
