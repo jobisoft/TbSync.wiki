@@ -8,7 +8,8 @@ TbSync
 Providers
 - [CalDAV & CardDAV](https://github.com/jobisoft/DAV-4-TbSync/wiki/About:-Provider-for-CalDAV-&-CardDAV)
 - [Exchange ActiveSync](https://github.com/jobisoft/EAS-4-TbSync/wiki/About:-Provider-for-Exchange-ActiveSync)
-- [Build your own provider](https://tbsync.readthedocs.org)
+- [Google](https://github.com/zanonmark/Google-4-TbSync)
+- [Build your own provider (outdated)](https://tbsync.readthedocs.org)
 
 Guides
 - [How to get started](How-to-get-started)
