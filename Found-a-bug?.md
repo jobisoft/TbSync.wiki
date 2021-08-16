@@ -1,5 +1,3 @@
-If you have found a bug, there is a chance that it has already been fixed. So **before reporting your bug, I kindly ask you to update TbSync** to the [latest beta](https://github.com/jobisoft/TbSync/wiki/Get-the-latest-TbSync-version#beta-release-channel).
-
 If you can still reproduce the bug, please do the following to report it:
 1) Enable the debug logging temporally in "TbSync Account Manager -> Help":
 
