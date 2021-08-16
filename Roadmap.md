@@ -1,8 +1,6 @@
 ### Todo
-- [ ] DAV: oauth (google)
-- [ ] ---------
+- [ ] Convert to WebExtension
 - [ ] TBSYNC: sync after local changes
-- [ ] TBSYNC: cardbook support for dav and eas
 - [ ] EAS: push only if card changed... use TB-to-vCard and EAS-to-vCard
 - [ ] DAV: sogo/synology (test site)
 - [ ] ---------
