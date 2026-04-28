@@ -2,7 +2,6 @@ TbSync
 - [About](https://github.com/jobisoft/TbSync/wiki/About:-TbSync)
 - [Found a bug?](Found-a-bug%3F)
 - [Support & feature requests](Support-&-feature-requests)
-- [Roadmap of upcoming features](Roadmap)
 
 Providers
 - [Exchange ActiveSync](https://github.com/jobisoft/EAS-4-TbSync/wiki/About:-Provider-for-Exchange-ActiveSync)
