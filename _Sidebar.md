@@ -11,4 +11,3 @@ Guides
 - [How to get started](How-to-get-started)
 - [How to sync an existing Thunderbird calendar to a remote account](How-to-sync-an-existing-Thunderbird-calendar-to-a-remote-account)
 - [How to use TbSync with self signed certificates?](How-to-use-TbSync-with-self-signed-or-otherwise-untrusted-certificates%3F)
-- [Advanced configurations](Advanced-configurations)
