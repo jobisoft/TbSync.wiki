@@ -5,7 +5,7 @@ TbSync
 
 Providers
 - [Exchange ActiveSync](https://github.com/jobisoft/EAS-4-TbSync/wiki/About:-Provider-for-Exchange-ActiveSync)
-- [Google](https://github.com/jobisoft/google-4-TbSync/wiki/How-to-generate-your-own-Google-API-Console-project-credentials)
+- [Google](https://github.com/jobisoft/google-4-tbsync/wiki/How-to-generate-your-own-Google-Cloud-Console-project-credentials)
 
 Guides
 - [How to get started](How-to-get-started)
