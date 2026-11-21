@@ -8,29 +8,31 @@ After the add-on has been installed successfully, the current status of the add-
 
 ## 2. Working with the TbSync account manager
 
-There is not much to see until some accounts have been defined. Open the _Account actions_ menu in the lower left corner to add a new account.
+There is not much to see until some accounts have been defined. Click the green plus (_Add account_) next to _Exchange ActiveSync_ in the _Available providers_ box to add a new account.
 
-![TbSync Account Manager](https://github.com/jobisoft/TbSync/raw/master/screenshots/TbSync_001.png)
+![TbSync Account Manager](images/TbSync_001.png)
 
 ### 2.1 Adding an ActiveSync account
 
-When adding an ActiveSync account, you will be prompted for the following details:
+When adding an ActiveSync account, you first choose the type of account:
 
-![TbSync Account Manager](https://raw.githubusercontent.com/jobisoft/EAS-4-TbSync/master/screenshots/autodiscover.png)
+* _Office 365 Business_ and _Personal Microsoft account_: you enter your Microsoft account email and sign in with Microsoft.
+* _Auto-detect_: you enter your email address and your password, and TbSync looks up the server for you (see the screenshot below).
+* _Custom EAS server_: you choose any name to identify the new account and enter the server URL, your user name (for ActiveSync that is probably an email address) and your password.
 
-Choose any name to identify the new account, enter your user name (for ActiveSync that is probably an email address) and your password. 
+![TbSync Account Manager](images/autodiscover.png)
 
-**Note:** Most ActiveSync servers support an _automated configuration_ process called Autodiscover. If this is not working for your ActiveSync account then you'll have to select _custom configuration_ and enter the server details by yourself. 
+**Note:** Most ActiveSync servers support an _automated configuration_ process called Autodiscover, which is what the _Auto-detect_ account type uses. If _Auto-detect_ is not working for your ActiveSync account then you'll have to select _Custom EAS server_ as the account type and enter the server details by yourself. 
 
-### 2.3 Activate the new account
+### 2.2 Activate the new account
 
 Before enabling the account, you may check the settings and the available options, which should be self explanatory.
 
-![TbSync Account Manager](https://github.com/jobisoft/TbSync/raw/master/screenshots/TbSync_004.png)
+![TbSync Account Manager](images/TbSync_004.png)
 
 An activated account will display a list of all resources available on your server:
 
-![TbSync Account Manager](https://github.com/jobisoft/TbSync/raw/master/screenshots/TbSync_005.png)
+![TbSync Account Manager](images/TbSync_005.png)
 
 TbSync supports contact, tasks and calendars. Select which resource you want to synchronize and click on _Synchronize now_.
 
